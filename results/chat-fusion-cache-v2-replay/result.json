@@ -1,0 +1,2271 @@
+{
+  "12": {
+    "mixed": {
+      "threshold": 10,
+      "trials_ns": {
+        "sparse": [
+          {
+            "setup": 2398000,
+            "checks": 0,
+            "purchase": 0,
+            "sparse": 110932000,
+            "delivery": 0,
+            "total": 114015000
+          },
+          {
+            "setup": 1622000,
+            "checks": 0,
+            "purchase": 0,
+            "sparse": 108922000,
+            "delivery": 0,
+            "total": 111210000
+          },
+          {
+            "setup": 1596000,
+            "checks": 0,
+            "purchase": 0,
+            "sparse": 112344000,
+            "delivery": 0,
+            "total": 114605000
+          },
+          {
+            "setup": 1653000,
+            "checks": 0,
+            "purchase": 0,
+            "sparse": 112671000,
+            "delivery": 0,
+            "total": 115084000
+          },
+          {
+            "setup": 1576000,
+            "checks": 0,
+            "purchase": 0,
+            "sparse": 114767000,
+            "delivery": 0,
+            "total": 117076000
+          },
+          {
+            "setup": 1683000,
+            "checks": 0,
+            "purchase": 0,
+            "sparse": 110496000,
+            "delivery": 0,
+            "total": 112889000
+          }
+        ],
+        "modal": [
+          {
+            "setup": 9617000,
+            "checks": 0,
+            "purchase": 0,
+            "sparse": 0,
+            "delivery": 3692000,
+            "total": 13726000
+          },
+          {
+            "setup": 9547000,
+            "checks": 0,
+            "purchase": 0,
+            "sparse": 0,
+            "delivery": 3519000,
+            "total": 13475000
+          },
+          {
+            "setup": 10174000,
+            "checks": 0,
+            "purchase": 0,
+            "sparse": 0,
+            "delivery": 3831000,
+            "total": 14513000
+          },
+          {
+            "setup": 9633000,
+            "checks": 0,
+            "purchase": 0,
+            "sparse": 0,
+            "delivery": 3613000,
+            "total": 13711000
+          },
+          {
+            "setup": 9534000,
+            "checks": 0,
+            "purchase": 0,
+            "sparse": 0,
+            "delivery": 3541000,
+            "total": 13495000
+          },
+          {
+            "setup": 9913000,
+            "checks": 0,
+            "purchase": 0,
+            "sparse": 0,
+            "delivery": 3951000,
+            "total": 14370000
+          }
+        ],
+        "spectral": [
+          {
+            "setup": 12318000,
+            "checks": 355000,
+            "purchase": 0,
+            "sparse": 0,
+            "delivery": 2890000,
+            "total": 16002000
+          },
+          {
+            "setup": 12337000,
+            "checks": 336000,
+            "purchase": 0,
+            "sparse": 0,
+            "delivery": 2765000,
+            "total": 15887000
+          },
+          {
+            "setup": 11451000,
+            "checks": 321000,
+            "purchase": 0,
+            "sparse": 0,
+            "delivery": 2753000,
+            "total": 14960000
+          },
+          {
+            "setup": 11671000,
+            "checks": 415000,
+            "purchase": 0,
+            "sparse": 0,
+            "delivery": 2890000,
+            "total": 15422000
+          },
+          {
+            "setup": 11935000,
+            "checks": 411000,
+            "purchase": 0,
+            "sparse": 0,
+            "delivery": 3149000,
+            "total": 15940000
+          },
+          {
+            "setup": 12269000,
+            "checks": 373000,
+            "purchase": 0,
+            "sparse": 0,
+            "delivery": 3012000,
+            "total": 16116000
+          }
+        ],
+        "staged": [
+          {
+            "setup": 2976000,
+            "checks": 344000,
+            "purchase": 0,
+            "sparse": 50027000,
+            "delivery": 1060000,
+            "total": 54941000
+          },
+          {
+            "setup": 2760000,
+            "checks": 341000,
+            "purchase": 0,
+            "sparse": 50757000,
+            "delivery": 1042000,
+            "total": 55451000
+          },
+          {
+            "setup": 2869000,
+            "checks": 345000,
+            "purchase": 0,
+            "sparse": 51494000,
+            "delivery": 1066000,
+            "total": 56323000
+          },
+          {
+            "setup": 2820000,
+            "checks": 381000,
+            "purchase": 0,
+            "sparse": 57189000,
+            "delivery": 1220000,
+            "total": 62241000
+          },
+          {
+            "setup": 2932000,
+            "checks": 350000,
+            "purchase": 0,
+            "sparse": 51823000,
+            "delivery": 1107000,
+            "total": 56746000
+          },
+          {
+            "setup": 2745000,
+            "checks": 361000,
+            "purchase": 0,
+            "sparse": 51754000,
+            "delivery": 1142000,
+            "total": 56596000
+          }
+        ],
+        "exact-rent": [
+          {
+            "setup": 1752000,
+            "checks": 0,
+            "purchase": 8114000,
+            "sparse": 8035000,
+            "delivery": 3317000,
+            "total": 21693000
+          },
+          {
+            "setup": 1575000,
+            "checks": 0,
+            "purchase": 7723000,
+            "sparse": 8069000,
+            "delivery": 3286000,
+            "total": 21097000
+          },
+          {
+            "setup": 1621000,
+            "checks": 0,
+            "purchase": 7818000,
+            "sparse": 8067000,
+            "delivery": 3383000,
+            "total": 21361000
+          },
+          {
+            "setup": 1669000,
+            "checks": 0,
+            "purchase": 8692000,
+            "sparse": 8618000,
+            "delivery": 3615000,
+            "total": 23081000
+          },
+          {
+            "setup": 1634000,
+            "checks": 0,
+            "purchase": 7929000,
+            "sparse": 8569000,
+            "delivery": 3457000,
+            "total": 22063000
+          },
+          {
+            "setup": 1918000,
+            "checks": 0,
+            "purchase": 8878000,
+            "sparse": 8905000,
+            "delivery": 3817000,
+            "total": 24046000
+          }
+        ],
+        "certificate-rent": [
+          {
+            "setup": 2860000,
+            "checks": 190000,
+            "purchase": 4041000,
+            "sparse": 4102000,
+            "delivery": 2737000,
+            "total": 14363000
+          },
+          {
+            "setup": 2868000,
+            "checks": 181000,
+            "purchase": 3874000,
+            "sparse": 3958000,
+            "delivery": 2593000,
+            "total": 13946000
+          },
+          {
+            "setup": 2791000,
+            "checks": 155000,
+            "purchase": 4157000,
+            "sparse": 4035000,
+            "delivery": 2698000,
+            "total": 14301000
+          },
+          {
+            "setup": 3070000,
+            "checks": 195000,
+            "purchase": 4354000,
+            "sparse": 4621000,
+            "delivery": 2965000,
+            "total": 15701000
+          },
+          {
+            "setup": 2757000,
+            "checks": 172000,
+            "purchase": 3918000,
+            "sparse": 4193000,
+            "delivery": 2670000,
+            "total": 14209000
+          },
+          {
+            "setup": 2891000,
+            "checks": 169000,
+            "purchase": 4154000,
+            "sparse": 3981000,
+            "delivery": 2687000,
+            "total": 14341000
+          }
+        ]
+      },
+      "median_cpu_ns": {
+        "sparse": 114310000,
+        "modal": 13718500,
+        "spectral": 15913500,
+        "staged": 56459500,
+        "exact-rent": 21878000,
+        "certificate-rent": 14321000
+      },
+      "verdict": {
+        "sparse": {
+          "certified": 0,
+          "bought": [],
+          "violations": 0
+        },
+        "modal": {
+          "certified": 0,
+          "bought": [],
+          "violations": 0
+        },
+        "spectral": {
+          "certified": 260,
+          "bought": [],
+          "violations": 0
+        },
+        "staged": {
+          "certified": 260,
+          "bought": [],
+          "violations": 0
+        },
+        "exact-rent": {
+          "certified": 0,
+          "bought": [
+            [
+              17,
+              1,
+              10
+            ],
+            [
+              23,
+              0,
+              10
+            ],
+            [
+              209,
+              2,
+              10
+            ],
+            [
+              212,
+              3,
+              10
+            ]
+          ],
+          "violations": 0
+        },
+        "certificate-rent": {
+          "certified": 260,
+          "bought": [
+            [
+              17,
+              1,
+              10
+            ],
+            [
+              212,
+              3,
+              10
+            ]
+          ],
+          "violations": 0
+        }
+      },
+      "shared_offline_verifier_ns": 218104000
+    },
+    "exact-heavy": {
+      "threshold": 10,
+      "trials_ns": {
+        "sparse": [
+          {
+            "setup": 1826000,
+            "checks": 0,
+            "purchase": 0,
+            "sparse": 111179000,
+            "delivery": 0,
+            "total": 113769000
+          },
+          {
+            "setup": 1673000,
+            "checks": 0,
+            "purchase": 0,
+            "sparse": 112289000,
+            "delivery": 0,
+            "total": 114670000
+          },
+          {
+            "setup": 1790000,
+            "checks": 0,
+            "purchase": 0,
+            "sparse": 119231000,
+            "delivery": 0,
+            "total": 121842000
+          },
+          {
+            "setup": 1637000,
+            "checks": 0,
+            "purchase": 0,
+            "sparse": 107789000,
+            "delivery": 0,
+            "total": 110111000
+          },
+          {
+            "setup": 1613000,
+            "checks": 0,
+            "purchase": 0,
+            "sparse": 107755000,
+            "delivery": 0,
+            "total": 110053000
+          },
+          {
+            "setup": 1556000,
+            "checks": 0,
+            "purchase": 0,
+            "sparse": 108154000,
+            "delivery": 0,
+            "total": 110417000
+          }
+        ],
+        "modal": [
+          {
+            "setup": 9388000,
+            "checks": 0,
+            "purchase": 0,
+            "sparse": 0,
+            "delivery": 3519000,
+            "total": 13340000
+          },
+          {
+            "setup": 10463000,
+            "checks": 0,
+            "purchase": 0,
+            "sparse": 0,
+            "delivery": 3738000,
+            "total": 14645000
+          },
+          {
+            "setup": 9343000,
+            "checks": 0,
+            "purchase": 0,
+            "sparse": 0,
+            "delivery": 3393000,
+            "total": 13136000
+          },
+          {
+            "setup": 9346000,
+            "checks": 0,
+            "purchase": 0,
+            "sparse": 0,
+            "delivery": 3428000,
+            "total": 13183000
+          },
+          {
+            "setup": 9512000,
+            "checks": 0,
+            "purchase": 0,
+            "sparse": 0,
+            "delivery": 3479000,
+            "total": 13423000
+          },
+          {
+            "setup": 9496000,
+            "checks": 0,
+            "purchase": 0,
+            "sparse": 0,
+            "delivery": 3460000,
+            "total": 13385000
+          }
+        ],
+        "spectral": [
+          {
+            "setup": 12153000,
+            "checks": 339000,
+            "purchase": 0,
+            "sparse": 0,
+            "delivery": 3463000,
+            "total": 16392000
+          },
+          {
+            "setup": 12868000,
+            "checks": 339000,
+            "purchase": 0,
+            "sparse": 0,
+            "delivery": 3551000,
+            "total": 17187000
+          },
+          {
+            "setup": 12768000,
+            "checks": 344000,
+            "purchase": 0,
+            "sparse": 0,
+            "delivery": 3503000,
+            "total": 17025000
+          },
+          {
+            "setup": 11511000,
+            "checks": 340000,
+            "purchase": 0,
+            "sparse": 0,
+            "delivery": 3383000,
+            "total": 15662000
+          },
+          {
+            "setup": 11735000,
+            "checks": 320000,
+            "purchase": 0,
+            "sparse": 0,
+            "delivery": 3452000,
+            "total": 15934000
+          },
+          {
+            "setup": 12251000,
+            "checks": 346000,
+            "purchase": 0,
+            "sparse": 0,
+            "delivery": 3524000,
+            "total": 16588000
+          }
+        ],
+        "staged": [
+          {
+            "setup": 3048000,
+            "checks": 397000,
+            "purchase": 0,
+            "sparse": 111871000,
+            "delivery": 0,
+            "total": 116050000
+          },
+          {
+            "setup": 2900000,
+            "checks": 424000,
+            "purchase": 0,
+            "sparse": 114718000,
+            "delivery": 0,
+            "total": 118747000
+          },
+          {
+            "setup": 2678000,
+            "checks": 587000,
+            "purchase": 0,
+            "sparse": 133915000,
+            "delivery": 0,
+            "total": 138074000
+          },
+          {
+            "setup": 2681000,
+            "checks": 351000,
+            "purchase": 0,
+            "sparse": 106784000,
+            "delivery": 0,
+            "total": 110527000
+          },
+          {
+            "setup": 2605000,
+            "checks": 386000,
+            "purchase": 0,
+            "sparse": 108367000,
+            "delivery": 0,
+            "total": 112043000
+          },
+          {
+            "setup": 3067000,
+            "checks": 570000,
+            "purchase": 0,
+            "sparse": 123192000,
+            "delivery": 0,
+            "total": 127675000
+          }
+        ],
+        "exact-rent": [
+          {
+            "setup": 1897000,
+            "checks": 0,
+            "purchase": 8371000,
+            "sparse": 8511000,
+            "delivery": 3360000,
+            "total": 22589000
+          },
+          {
+            "setup": 1612000,
+            "checks": 0,
+            "purchase": 8095000,
+            "sparse": 8586000,
+            "delivery": 3365000,
+            "total": 22154000
+          },
+          {
+            "setup": 2162000,
+            "checks": 0,
+            "purchase": 9852000,
+            "sparse": 8494000,
+            "delivery": 5480000,
+            "total": 26771000
+          },
+          {
+            "setup": 1608000,
+            "checks": 0,
+            "purchase": 7741000,
+            "sparse": 7835000,
+            "delivery": 3213000,
+            "total": 20847000
+          },
+          {
+            "setup": 1458000,
+            "checks": 0,
+            "purchase": 7649000,
+            "sparse": 7844000,
+            "delivery": 3242000,
+            "total": 20622000
+          },
+          {
+            "setup": 1831000,
+            "checks": 0,
+            "purchase": 8249000,
+            "sparse": 8874000,
+            "delivery": 3548000,
+            "total": 23009000
+          }
+        ],
+        "certificate-rent": [
+          {
+            "setup": 2895000,
+            "checks": 40000,
+            "purchase": 8699000,
+            "sparse": 8500000,
+            "delivery": 3602000,
+            "total": 24230000
+          },
+          {
+            "setup": 2931000,
+            "checks": 44000,
+            "purchase": 7969000,
+            "sparse": 8468000,
+            "delivery": 3356000,
+            "total": 23239000
+          },
+          {
+            "setup": 5631000,
+            "checks": 59000,
+            "purchase": 9741000,
+            "sparse": 11165000,
+            "delivery": 4013000,
+            "total": 31223000
+          },
+          {
+            "setup": 2740000,
+            "checks": 37000,
+            "purchase": 7693000,
+            "sparse": 8297000,
+            "delivery": 3245000,
+            "total": 22480000
+          },
+          {
+            "setup": 2654000,
+            "checks": 39000,
+            "purchase": 7685000,
+            "sparse": 8199000,
+            "delivery": 3178000,
+            "total": 22218000
+          },
+          {
+            "setup": 2761000,
+            "checks": 35000,
+            "purchase": 7847000,
+            "sparse": 8044000,
+            "delivery": 3251000,
+            "total": 22390000
+          }
+        ]
+      },
+      "median_cpu_ns": {
+        "sparse": 112093000,
+        "modal": 13362500,
+        "spectral": 16490000,
+        "staged": 117398500,
+        "exact-rent": 22371500,
+        "certificate-rent": 22859500
+      },
+      "verdict": {
+        "sparse": {
+          "certified": 0,
+          "bought": [],
+          "violations": 0
+        },
+        "modal": {
+          "certified": 0,
+          "bought": [],
+          "violations": 0
+        },
+        "spectral": {
+          "certified": 0,
+          "bought": [],
+          "violations": 0
+        },
+        "staged": {
+          "certified": 0,
+          "bought": [],
+          "violations": 0
+        },
+        "exact-rent": {
+          "certified": 0,
+          "bought": [
+            [
+              19,
+              0,
+              10
+            ],
+            [
+              24,
+              1,
+              10
+            ],
+            [
+              135,
+              2,
+              10
+            ],
+            [
+              178,
+              3,
+              10
+            ]
+          ],
+          "violations": 0
+        },
+        "certificate-rent": {
+          "certified": 0,
+          "bought": [
+            [
+              19,
+              0,
+              10
+            ],
+            [
+              24,
+              1,
+              10
+            ],
+            [
+              135,
+              2,
+              10
+            ],
+            [
+              178,
+              3,
+              10
+            ]
+          ],
+          "violations": 0
+        }
+      },
+      "shared_offline_verifier_ns": 200698000
+    }
+  },
+  "18": {
+    "mixed": {
+      "threshold": 21,
+      "trials_ns": {
+        "sparse": [
+          {
+            "setup": 1769000,
+            "checks": 0,
+            "purchase": 0,
+            "sparse": 250195000,
+            "delivery": 0,
+            "total": 253083000
+          },
+          {
+            "setup": 1790000,
+            "checks": 0,
+            "purchase": 0,
+            "sparse": 243456000,
+            "delivery": 0,
+            "total": 246130000
+          },
+          {
+            "setup": 2381000,
+            "checks": 0,
+            "purchase": 0,
+            "sparse": 255002000,
+            "delivery": 0,
+            "total": 258527000
+          },
+          {
+            "setup": 1812000,
+            "checks": 0,
+            "purchase": 0,
+            "sparse": 239115000,
+            "delivery": 0,
+            "total": 241765000
+          },
+          {
+            "setup": 1779000,
+            "checks": 0,
+            "purchase": 0,
+            "sparse": 241882000,
+            "delivery": 0,
+            "total": 244586000
+          },
+          {
+            "setup": 1851000,
+            "checks": 0,
+            "purchase": 0,
+            "sparse": 247754000,
+            "delivery": 0,
+            "total": 250562000
+          }
+        ],
+        "modal": [
+          {
+            "setup": 46269000,
+            "checks": 0,
+            "purchase": 0,
+            "sparse": 0,
+            "delivery": 4563000,
+            "total": 51293000
+          },
+          {
+            "setup": 45016000,
+            "checks": 0,
+            "purchase": 0,
+            "sparse": 0,
+            "delivery": 4458000,
+            "total": 49901000
+          },
+          {
+            "setup": 50266000,
+            "checks": 0,
+            "purchase": 0,
+            "sparse": 0,
+            "delivery": 4519000,
+            "total": 55211000
+          },
+          {
+            "setup": 45123000,
+            "checks": 0,
+            "purchase": 0,
+            "sparse": 0,
+            "delivery": 4574000,
+            "total": 50149000
+          },
+          {
+            "setup": 51576000,
+            "checks": 0,
+            "purchase": 0,
+            "sparse": 0,
+            "delivery": 5117000,
+            "total": 57156000
+          },
+          {
+            "setup": 45804000,
+            "checks": 0,
+            "purchase": 0,
+            "sparse": 0,
+            "delivery": 4509000,
+            "total": 50729000
+          }
+        ],
+        "spectral": [
+          {
+            "setup": 49532000,
+            "checks": 333000,
+            "purchase": 0,
+            "sparse": 0,
+            "delivery": 3204000,
+            "total": 53518000
+          },
+          {
+            "setup": 48805000,
+            "checks": 334000,
+            "purchase": 0,
+            "sparse": 0,
+            "delivery": 3212000,
+            "total": 52790000
+          },
+          {
+            "setup": 48747000,
+            "checks": 325000,
+            "purchase": 0,
+            "sparse": 0,
+            "delivery": 3225000,
+            "total": 52730000
+          },
+          {
+            "setup": 49380000,
+            "checks": 326000,
+            "purchase": 0,
+            "sparse": 0,
+            "delivery": 3257000,
+            "total": 53425000
+          },
+          {
+            "setup": 55584000,
+            "checks": 407000,
+            "purchase": 0,
+            "sparse": 0,
+            "delivery": 3767000,
+            "total": 60228000
+          },
+          {
+            "setup": 49017000,
+            "checks": 338000,
+            "purchase": 0,
+            "sparse": 0,
+            "delivery": 3362000,
+            "total": 53196000
+          }
+        ],
+        "staged": [
+          {
+            "setup": 4005000,
+            "checks": 366000,
+            "purchase": 0,
+            "sparse": 109783000,
+            "delivery": 1151000,
+            "total": 115933000
+          },
+          {
+            "setup": 3992000,
+            "checks": 364000,
+            "purchase": 0,
+            "sparse": 112687000,
+            "delivery": 1101000,
+            "total": 118790000
+          },
+          {
+            "setup": 4009000,
+            "checks": 422000,
+            "purchase": 0,
+            "sparse": 116848000,
+            "delivery": 1241000,
+            "total": 123303000
+          },
+          {
+            "setup": 4543000,
+            "checks": 414000,
+            "purchase": 0,
+            "sparse": 117372000,
+            "delivery": 1211000,
+            "total": 124190000
+          },
+          {
+            "setup": 4696000,
+            "checks": 487000,
+            "purchase": 0,
+            "sparse": 119598000,
+            "delivery": 1315000,
+            "total": 126918000
+          },
+          {
+            "setup": 4086000,
+            "checks": 330000,
+            "purchase": 0,
+            "sparse": 111168000,
+            "delivery": 1138000,
+            "total": 117382000
+          }
+        ],
+        "exact-rent": [
+          {
+            "setup": 1772000,
+            "checks": 0,
+            "purchase": 43669000,
+            "sparse": 37037000,
+            "delivery": 3900000,
+            "total": 86892000
+          },
+          {
+            "setup": 1877000,
+            "checks": 0,
+            "purchase": 42891000,
+            "sparse": 37767000,
+            "delivery": 3918000,
+            "total": 86983000
+          },
+          {
+            "setup": 1848000,
+            "checks": 0,
+            "purchase": 47618000,
+            "sparse": 39964000,
+            "delivery": 4073000,
+            "total": 94113000
+          },
+          {
+            "setup": 1820000,
+            "checks": 0,
+            "purchase": 43181000,
+            "sparse": 38735000,
+            "delivery": 3928000,
+            "total": 88176000
+          },
+          {
+            "setup": 1724000,
+            "checks": 0,
+            "purchase": 43347000,
+            "sparse": 37627000,
+            "delivery": 3839000,
+            "total": 87074000
+          },
+          {
+            "setup": 1811000,
+            "checks": 0,
+            "purchase": 43575000,
+            "sparse": 37495000,
+            "delivery": 3857000,
+            "total": 87286000
+          }
+        ],
+        "certificate-rent": [
+          {
+            "setup": 4229000,
+            "checks": 189000,
+            "purchase": 21385000,
+            "sparse": 18281000,
+            "delivery": 2938000,
+            "total": 47513000
+          },
+          {
+            "setup": 4352000,
+            "checks": 188000,
+            "purchase": 21237000,
+            "sparse": 17848000,
+            "delivery": 3057000,
+            "total": 47177000
+          },
+          {
+            "setup": 5139000,
+            "checks": 200000,
+            "purchase": 21748000,
+            "sparse": 18378000,
+            "delivery": 3093000,
+            "total": 49079000
+          },
+          {
+            "setup": 4416000,
+            "checks": 169000,
+            "purchase": 21453000,
+            "sparse": 18053000,
+            "delivery": 2975000,
+            "total": 47547000
+          },
+          {
+            "setup": 4173000,
+            "checks": 183000,
+            "purchase": 21307000,
+            "sparse": 18027000,
+            "delivery": 2925000,
+            "total": 47086000
+          },
+          {
+            "setup": 4482000,
+            "checks": 206000,
+            "purchase": 21735000,
+            "sparse": 18629000,
+            "delivery": 3046000,
+            "total": 48575000
+          }
+        ]
+      },
+      "median_cpu_ns": {
+        "sparse": 248346000,
+        "modal": 51011000,
+        "spectral": 53310500,
+        "staged": 121046500,
+        "exact-rent": 87180000,
+        "certificate-rent": 47530000
+      },
+      "verdict": {
+        "sparse": {
+          "certified": 0,
+          "bought": [],
+          "violations": 0
+        },
+        "modal": {
+          "certified": 0,
+          "bought": [],
+          "violations": 0
+        },
+        "spectral": {
+          "certified": 260,
+          "bought": [],
+          "violations": 0
+        },
+        "staged": {
+          "certified": 260,
+          "bought": [],
+          "violations": 0
+        },
+        "exact-rent": {
+          "certified": 0,
+          "bought": [
+            [
+              48,
+              0,
+              21
+            ],
+            [
+              50,
+              1,
+              21
+            ],
+            [
+              265,
+              2,
+              21
+            ],
+            [
+              377,
+              3,
+              21
+            ]
+          ],
+          "violations": 0
+        },
+        "certificate-rent": {
+          "certified": 260,
+          "bought": [
+            [
+              50,
+              1,
+              21
+            ],
+            [
+              377,
+              3,
+              21
+            ]
+          ],
+          "violations": 0
+        }
+      },
+      "shared_offline_verifier_ns": 1011281000
+    },
+    "exact-heavy": {
+      "threshold": 21,
+      "trials_ns": {
+        "sparse": [
+          {
+            "setup": 1819000,
+            "checks": 0,
+            "purchase": 0,
+            "sparse": 239991000,
+            "delivery": 0,
+            "total": 242706000
+          },
+          {
+            "setup": 2026000,
+            "checks": 0,
+            "purchase": 0,
+            "sparse": 247344000,
+            "delivery": 0,
+            "total": 250272000
+          },
+          {
+            "setup": 2282000,
+            "checks": 0,
+            "purchase": 0,
+            "sparse": 242037000,
+            "delivery": 0,
+            "total": 245127000
+          },
+          {
+            "setup": 2502000,
+            "checks": 0,
+            "purchase": 0,
+            "sparse": 244222000,
+            "delivery": 0,
+            "total": 247647000
+          },
+          {
+            "setup": 1944000,
+            "checks": 0,
+            "purchase": 0,
+            "sparse": 242178000,
+            "delivery": 0,
+            "total": 245033000
+          },
+          {
+            "setup": 2319000,
+            "checks": 0,
+            "purchase": 0,
+            "sparse": 259743000,
+            "delivery": 0,
+            "total": 263143000
+          }
+        ],
+        "modal": [
+          {
+            "setup": 45511000,
+            "checks": 0,
+            "purchase": 0,
+            "sparse": 0,
+            "delivery": 4528000,
+            "total": 50460000
+          },
+          {
+            "setup": 46848000,
+            "checks": 0,
+            "purchase": 0,
+            "sparse": 0,
+            "delivery": 4629000,
+            "total": 51923000
+          },
+          {
+            "setup": 45827000,
+            "checks": 0,
+            "purchase": 0,
+            "sparse": 0,
+            "delivery": 4596000,
+            "total": 50853000
+          },
+          {
+            "setup": 45828000,
+            "checks": 0,
+            "purchase": 0,
+            "sparse": 0,
+            "delivery": 4512000,
+            "total": 50746000
+          },
+          {
+            "setup": 45632000,
+            "checks": 0,
+            "purchase": 0,
+            "sparse": 0,
+            "delivery": 4447000,
+            "total": 50528000
+          },
+          {
+            "setup": 46173000,
+            "checks": 0,
+            "purchase": 0,
+            "sparse": 0,
+            "delivery": 4624000,
+            "total": 51250000
+          }
+        ],
+        "spectral": [
+          {
+            "setup": 48695000,
+            "checks": 384000,
+            "purchase": 0,
+            "sparse": 0,
+            "delivery": 4651000,
+            "total": 54170000
+          },
+          {
+            "setup": 52881000,
+            "checks": 398000,
+            "purchase": 0,
+            "sparse": 0,
+            "delivery": 4768000,
+            "total": 58487000
+          },
+          {
+            "setup": 49739000,
+            "checks": 347000,
+            "purchase": 0,
+            "sparse": 0,
+            "delivery": 4492000,
+            "total": 55012000
+          },
+          {
+            "setup": 49507000,
+            "checks": 355000,
+            "purchase": 0,
+            "sparse": 0,
+            "delivery": 4619000,
+            "total": 54932000
+          },
+          {
+            "setup": 49358000,
+            "checks": 367000,
+            "purchase": 0,
+            "sparse": 0,
+            "delivery": 4647000,
+            "total": 54833000
+          },
+          {
+            "setup": 56884000,
+            "checks": 391000,
+            "purchase": 0,
+            "sparse": 0,
+            "delivery": 5049000,
+            "total": 62820000
+          }
+        ],
+        "staged": [
+          {
+            "setup": 4094000,
+            "checks": 750000,
+            "purchase": 0,
+            "sparse": 267857000,
+            "delivery": 0,
+            "total": 273856000
+          },
+          {
+            "setup": 4986000,
+            "checks": 646000,
+            "purchase": 0,
+            "sparse": 254736000,
+            "delivery": 0,
+            "total": 261414000
+          },
+          {
+            "setup": 4080000,
+            "checks": 459000,
+            "purchase": 0,
+            "sparse": 238714000,
+            "delivery": 0,
+            "total": 244038000
+          },
+          {
+            "setup": 4534000,
+            "checks": 622000,
+            "purchase": 0,
+            "sparse": 254902000,
+            "delivery": 0,
+            "total": 261034000
+          },
+          {
+            "setup": 4256000,
+            "checks": 453000,
+            "purchase": 0,
+            "sparse": 234004000,
+            "delivery": 0,
+            "total": 239538000
+          },
+          {
+            "setup": 5215000,
+            "checks": 517000,
+            "purchase": 0,
+            "sparse": 242710000,
+            "delivery": 0,
+            "total": 249368000
+          }
+        ],
+        "exact-rent": [
+          {
+            "setup": 1848000,
+            "checks": 0,
+            "purchase": 44066000,
+            "sparse": 39382000,
+            "delivery": 4086000,
+            "total": 89891000
+          },
+          {
+            "setup": 1877000,
+            "checks": 0,
+            "purchase": 44921000,
+            "sparse": 40160000,
+            "delivery": 3965000,
+            "total": 91487000
+          },
+          {
+            "setup": 1871000,
+            "checks": 0,
+            "purchase": 43873000,
+            "sparse": 39543000,
+            "delivery": 4023000,
+            "total": 89861000
+          },
+          {
+            "setup": 1837000,
+            "checks": 0,
+            "purchase": 45192000,
+            "sparse": 42796000,
+            "delivery": 4154000,
+            "total": 94663000
+          },
+          {
+            "setup": 1776000,
+            "checks": 0,
+            "purchase": 43690000,
+            "sparse": 37814000,
+            "delivery": 3902000,
+            "total": 87695000
+          },
+          {
+            "setup": 1852000,
+            "checks": 0,
+            "purchase": 43031000,
+            "sparse": 38234000,
+            "delivery": 3893000,
+            "total": 87537000
+          }
+        ],
+        "certificate-rent": [
+          {
+            "setup": 4522000,
+            "checks": 82000,
+            "purchase": 43741000,
+            "sparse": 37698000,
+            "delivery": 3942000,
+            "total": 90518000
+          },
+          {
+            "setup": 4342000,
+            "checks": 96000,
+            "purchase": 44233000,
+            "sparse": 39210000,
+            "delivery": 4192000,
+            "total": 92630000
+          },
+          {
+            "setup": 4492000,
+            "checks": 85000,
+            "purchase": 44085000,
+            "sparse": 38175000,
+            "delivery": 4101000,
+            "total": 91465000
+          },
+          {
+            "setup": 4303000,
+            "checks": 113000,
+            "purchase": 45258000,
+            "sparse": 39758000,
+            "delivery": 4482000,
+            "total": 94533000
+          },
+          {
+            "setup": 4228000,
+            "checks": 80000,
+            "purchase": 43103000,
+            "sparse": 37984000,
+            "delivery": 3909000,
+            "total": 89862000
+          },
+          {
+            "setup": 4110000,
+            "checks": 88000,
+            "purchase": 44027000,
+            "sparse": 37889000,
+            "delivery": 4039000,
+            "total": 90725000
+          }
+        ]
+      },
+      "median_cpu_ns": {
+        "sparse": 246387000,
+        "modal": 50799500,
+        "spectral": 54972000,
+        "staged": 255201000,
+        "exact-rent": 89876000,
+        "certificate-rent": 91095000
+      },
+      "verdict": {
+        "sparse": {
+          "certified": 0,
+          "bought": [],
+          "violations": 0
+        },
+        "modal": {
+          "certified": 0,
+          "bought": [],
+          "violations": 0
+        },
+        "spectral": {
+          "certified": 0,
+          "bought": [],
+          "violations": 0
+        },
+        "staged": {
+          "certified": 0,
+          "bought": [],
+          "violations": 0
+        },
+        "exact-rent": {
+          "certified": 0,
+          "bought": [
+            [
+              48,
+              0,
+              21
+            ],
+            [
+              51,
+              1,
+              21
+            ],
+            [
+              283,
+              2,
+              21
+            ],
+            [
+              381,
+              3,
+              21
+            ]
+          ],
+          "violations": 0
+        },
+        "certificate-rent": {
+          "certified": 0,
+          "bought": [
+            [
+              48,
+              0,
+              21
+            ],
+            [
+              51,
+              1,
+              21
+            ],
+            [
+              283,
+              2,
+              21
+            ],
+            [
+              381,
+              3,
+              21
+            ]
+          ],
+          "violations": 0
+        }
+      },
+      "shared_offline_verifier_ns": 992265000
+    }
+  },
+  "24": {
+    "mixed": {
+      "threshold": 50,
+      "trials_ns": {
+        "sparse": [
+          {
+            "setup": 2470000,
+            "checks": 0,
+            "purchase": 0,
+            "sparse": 449722000,
+            "delivery": 0,
+            "total": 453409000
+          },
+          {
+            "setup": 2041000,
+            "checks": 0,
+            "purchase": 0,
+            "sparse": 449302000,
+            "delivery": 0,
+            "total": 452378000
+          },
+          {
+            "setup": 2061000,
+            "checks": 0,
+            "purchase": 0,
+            "sparse": 453255000,
+            "delivery": 0,
+            "total": 456267000
+          },
+          {
+            "setup": 2237000,
+            "checks": 0,
+            "purchase": 0,
+            "sparse": 463477000,
+            "delivery": 0,
+            "total": 466947000
+          },
+          {
+            "setup": 2167000,
+            "checks": 0,
+            "purchase": 0,
+            "sparse": 468167000,
+            "delivery": 0,
+            "total": 471557000
+          },
+          {
+            "setup": 2278000,
+            "checks": 0,
+            "purchase": 0,
+            "sparse": 479624000,
+            "delivery": 0,
+            "total": 483342000
+          }
+        ],
+        "modal": [
+          {
+            "setup": 195514000,
+            "checks": 0,
+            "purchase": 0,
+            "sparse": 0,
+            "delivery": 6123000,
+            "total": 202072000
+          },
+          {
+            "setup": 196536000,
+            "checks": 0,
+            "purchase": 0,
+            "sparse": 0,
+            "delivery": 6102000,
+            "total": 203104000
+          },
+          {
+            "setup": 198113000,
+            "checks": 0,
+            "purchase": 0,
+            "sparse": 0,
+            "delivery": 6207000,
+            "total": 204825000
+          },
+          {
+            "setup": 195822000,
+            "checks": 0,
+            "purchase": 0,
+            "sparse": 0,
+            "delivery": 6137000,
+            "total": 202428000
+          },
+          {
+            "setup": 195451000,
+            "checks": 0,
+            "purchase": 0,
+            "sparse": 0,
+            "delivery": 6101000,
+            "total": 202000000
+          },
+          {
+            "setup": 198018000,
+            "checks": 0,
+            "purchase": 0,
+            "sparse": 0,
+            "delivery": 6190000,
+            "total": 204684000
+          }
+        ],
+        "spectral": [
+          {
+            "setup": 202161000,
+            "checks": 347000,
+            "purchase": 0,
+            "sparse": 0,
+            "delivery": 4029000,
+            "total": 206989000
+          },
+          {
+            "setup": 217336000,
+            "checks": 352000,
+            "purchase": 0,
+            "sparse": 0,
+            "delivery": 4071000,
+            "total": 222217000
+          },
+          {
+            "setup": 200941000,
+            "checks": 343000,
+            "purchase": 0,
+            "sparse": 0,
+            "delivery": 4033000,
+            "total": 205765000
+          },
+          {
+            "setup": 201159000,
+            "checks": 352000,
+            "purchase": 0,
+            "sparse": 0,
+            "delivery": 3953000,
+            "total": 205884000
+          },
+          {
+            "setup": 201639000,
+            "checks": 338000,
+            "purchase": 0,
+            "sparse": 0,
+            "delivery": 3968000,
+            "total": 206384000
+          },
+          {
+            "setup": 202679000,
+            "checks": 333000,
+            "purchase": 0,
+            "sparse": 0,
+            "delivery": 3966000,
+            "total": 207429000
+          }
+        ],
+        "staged": [
+          {
+            "setup": 7010000,
+            "checks": 400000,
+            "purchase": 0,
+            "sparse": 215675000,
+            "delivery": 1192000,
+            "total": 225033000
+          },
+          {
+            "setup": 11410000,
+            "checks": 592000,
+            "purchase": 0,
+            "sparse": 231687000,
+            "delivery": 1556000,
+            "total": 246176000
+          },
+          {
+            "setup": 7018000,
+            "checks": 463000,
+            "purchase": 0,
+            "sparse": 221862000,
+            "delivery": 1366000,
+            "total": 231556000
+          },
+          {
+            "setup": 6845000,
+            "checks": 569000,
+            "purchase": 0,
+            "sparse": 226911000,
+            "delivery": 1468000,
+            "total": 236701000
+          },
+          {
+            "setup": 6997000,
+            "checks": 401000,
+            "purchase": 0,
+            "sparse": 213732000,
+            "delivery": 1178000,
+            "total": 223038000
+          },
+          {
+            "setup": 6989000,
+            "checks": 447000,
+            "purchase": 0,
+            "sparse": 215698000,
+            "delivery": 1236000,
+            "total": 225068000
+          }
+        ],
+        "exact-rent": [
+          {
+            "setup": 2069000,
+            "checks": 0,
+            "purchase": 96962000,
+            "sparse": 142763000,
+            "delivery": 4301000,
+            "total": 246765000
+          },
+          {
+            "setup": 2281000,
+            "checks": 0,
+            "purchase": 101511000,
+            "sparse": 162445000,
+            "delivery": 4511000,
+            "total": 271693000
+          },
+          {
+            "setup": 3340000,
+            "checks": 0,
+            "purchase": 97494000,
+            "sparse": 172135000,
+            "delivery": 4440000,
+            "total": 278470000
+          },
+          {
+            "setup": 2106000,
+            "checks": 0,
+            "purchase": 101991000,
+            "sparse": 151227000,
+            "delivery": 4392000,
+            "total": 260574000
+          },
+          {
+            "setup": 1970000,
+            "checks": 0,
+            "purchase": 97100000,
+            "sparse": 145786000,
+            "delivery": 4449000,
+            "total": 250045000
+          },
+          {
+            "setup": 2053000,
+            "checks": 0,
+            "purchase": 96277000,
+            "sparse": 143874000,
+            "delivery": 4403000,
+            "total": 247332000
+          }
+        ],
+        "certificate-rent": [
+          {
+            "setup": 6608000,
+            "checks": 228000,
+            "purchase": 47729000,
+            "sparse": 67253000,
+            "delivery": 3454000,
+            "total": 125853000
+          },
+          {
+            "setup": 7496000,
+            "checks": 251000,
+            "purchase": 47676000,
+            "sparse": 67576000,
+            "delivery": 3240000,
+            "total": 126756000
+          },
+          {
+            "setup": 7212000,
+            "checks": 234000,
+            "purchase": 47898000,
+            "sparse": 68604000,
+            "delivery": 3208000,
+            "total": 127722000
+          },
+          {
+            "setup": 6716000,
+            "checks": 250000,
+            "purchase": 49240000,
+            "sparse": 68671000,
+            "delivery": 3332000,
+            "total": 128816000
+          },
+          {
+            "setup": 7440000,
+            "checks": 285000,
+            "purchase": 49567000,
+            "sparse": 70206000,
+            "delivery": 3361000,
+            "total": 131433000
+          },
+          {
+            "setup": 6628000,
+            "checks": 279000,
+            "purchase": 47426000,
+            "sparse": 67488000,
+            "delivery": 3443000,
+            "total": 125855000
+          }
+        ]
+      },
+      "median_cpu_ns": {
+        "sparse": 461607000,
+        "modal": 202766000,
+        "spectral": 206686500,
+        "staged": 228312000,
+        "exact-rent": 255309500,
+        "certificate-rent": 127239000
+      },
+      "verdict": {
+        "sparse": {
+          "certified": 0,
+          "bought": [],
+          "violations": 0
+        },
+        "modal": {
+          "certified": 0,
+          "bought": [],
+          "violations": 0
+        },
+        "spectral": {
+          "certified": 260,
+          "bought": [],
+          "violations": 0
+        },
+        "staged": {
+          "certified": 260,
+          "bought": [],
+          "violations": 0
+        },
+        "exact-rent": {
+          "certified": 0,
+          "bought": [
+            [
+              112,
+              1,
+              50
+            ],
+            [
+              119,
+              0,
+              50
+            ]
+          ],
+          "violations": 0
+        },
+        "certificate-rent": {
+          "certified": 260,
+          "bought": [
+            [
+              112,
+              1,
+              50
+            ]
+          ],
+          "violations": 0
+        }
+      },
+      "shared_offline_verifier_ns": 4172075000
+    },
+    "exact-heavy": {
+      "threshold": 50,
+      "trials_ns": {
+        "sparse": [
+          {
+            "setup": 2564000,
+            "checks": 0,
+            "purchase": 0,
+            "sparse": 496328000,
+            "delivery": 0,
+            "total": 500036000
+          },
+          {
+            "setup": 2638000,
+            "checks": 0,
+            "purchase": 0,
+            "sparse": 464672000,
+            "delivery": 0,
+            "total": 468489000
+          },
+          {
+            "setup": 2181000,
+            "checks": 0,
+            "purchase": 0,
+            "sparse": 457321000,
+            "delivery": 0,
+            "total": 460618000
+          },
+          {
+            "setup": 2065000,
+            "checks": 0,
+            "purchase": 0,
+            "sparse": 457864000,
+            "delivery": 0,
+            "total": 461094000
+          },
+          {
+            "setup": 2429000,
+            "checks": 0,
+            "purchase": 0,
+            "sparse": 703216000,
+            "delivery": 0,
+            "total": 708086000
+          },
+          {
+            "setup": 2683000,
+            "checks": 0,
+            "purchase": 0,
+            "sparse": 653618000,
+            "delivery": 0,
+            "total": 657907000
+          }
+        ],
+        "modal": [
+          {
+            "setup": 205106000,
+            "checks": 0,
+            "purchase": 0,
+            "sparse": 0,
+            "delivery": 6616000,
+            "total": 212180000
+          },
+          {
+            "setup": 194943000,
+            "checks": 0,
+            "purchase": 0,
+            "sparse": 0,
+            "delivery": 6379000,
+            "total": 201799000
+          },
+          {
+            "setup": 191093000,
+            "checks": 0,
+            "purchase": 0,
+            "sparse": 0,
+            "delivery": 6057000,
+            "total": 197600000
+          },
+          {
+            "setup": 200071000,
+            "checks": 0,
+            "purchase": 0,
+            "sparse": 0,
+            "delivery": 6334000,
+            "total": 206886000
+          },
+          {
+            "setup": 274301000,
+            "checks": 0,
+            "purchase": 0,
+            "sparse": 0,
+            "delivery": 7702000,
+            "total": 282586000
+          },
+          {
+            "setup": 307348000,
+            "checks": 0,
+            "purchase": 0,
+            "sparse": 0,
+            "delivery": 8278000,
+            "total": 316239000
+          }
+        ],
+        "spectral": [
+          {
+            "setup": 223085000,
+            "checks": 354000,
+            "purchase": 0,
+            "sparse": 0,
+            "delivery": 6144000,
+            "total": 230042000
+          },
+          {
+            "setup": 204222000,
+            "checks": 413000,
+            "purchase": 0,
+            "sparse": 0,
+            "delivery": 6298000,
+            "total": 211397000
+          },
+          {
+            "setup": 198619000,
+            "checks": 358000,
+            "purchase": 0,
+            "sparse": 0,
+            "delivery": 5983000,
+            "total": 205405000
+          },
+          {
+            "setup": 232151000,
+            "checks": 454000,
+            "purchase": 0,
+            "sparse": 0,
+            "delivery": 7463000,
+            "total": 240655000
+          },
+          {
+            "setup": 272380000,
+            "checks": 493000,
+            "purchase": 0,
+            "sparse": 0,
+            "delivery": 7880000,
+            "total": 281407000
+          },
+          {
+            "setup": 298955000,
+            "checks": 574000,
+            "purchase": 0,
+            "sparse": 0,
+            "delivery": 9259000,
+            "total": 309506000
+          }
+        ],
+        "staged": [
+          {
+            "setup": 6770000,
+            "checks": 1026000,
+            "purchase": 0,
+            "sparse": 517270000,
+            "delivery": 0,
+            "total": 526673000
+          },
+          {
+            "setup": 6813000,
+            "checks": 529000,
+            "purchase": 0,
+            "sparse": 443249000,
+            "delivery": 0,
+            "total": 451620000
+          },
+          {
+            "setup": 6788000,
+            "checks": 526000,
+            "purchase": 0,
+            "sparse": 448910000,
+            "delivery": 0,
+            "total": 457256000
+          },
+          {
+            "setup": 6813000,
+            "checks": 539000,
+            "purchase": 0,
+            "sparse": 451977000,
+            "delivery": 0,
+            "total": 460356000
+          },
+          {
+            "setup": 9511000,
+            "checks": 1546000,
+            "purchase": 0,
+            "sparse": 723138000,
+            "delivery": 0,
+            "total": 736188000
+          },
+          {
+            "setup": 11019000,
+            "checks": 1032000,
+            "purchase": 0,
+            "sparse": 612881000,
+            "delivery": 0,
+            "total": 626402000
+          }
+        ],
+        "exact-rent": [
+          {
+            "setup": 2368000,
+            "checks": 0,
+            "purchase": 108840000,
+            "sparse": 168194000,
+            "delivery": 4835000,
+            "total": 285226000
+          },
+          {
+            "setup": 2055000,
+            "checks": 0,
+            "purchase": 99823000,
+            "sparse": 149505000,
+            "delivery": 4552000,
+            "total": 256701000
+          },
+          {
+            "setup": 2303000,
+            "checks": 0,
+            "purchase": 97772000,
+            "sparse": 156085000,
+            "delivery": 4772000,
+            "total": 261761000
+          },
+          {
+            "setup": 2256000,
+            "checks": 0,
+            "purchase": 98263000,
+            "sparse": 151112000,
+            "delivery": 4732000,
+            "total": 257166000
+          },
+          {
+            "setup": 2604000,
+            "checks": 0,
+            "purchase": 114495000,
+            "sparse": 184563000,
+            "delivery": 5440000,
+            "total": 308113000
+          },
+          {
+            "setup": 3460000,
+            "checks": 0,
+            "purchase": 115879000,
+            "sparse": 180537000,
+            "delivery": 5629000,
+            "total": 306353000
+          }
+        ],
+        "certificate-rent": [
+          {
+            "setup": 8658000,
+            "checks": 241000,
+            "purchase": 106790000,
+            "sparse": 153772000,
+            "delivery": 4490000,
+            "total": 274728000
+          },
+          {
+            "setup": 7266000,
+            "checks": 235000,
+            "purchase": 101346000,
+            "sparse": 150637000,
+            "delivery": 4538000,
+            "total": 264785000
+          },
+          {
+            "setup": 7644000,
+            "checks": 256000,
+            "purchase": 98140000,
+            "sparse": 155598000,
+            "delivery": 4770000,
+            "total": 267299000
+          },
+          {
+            "setup": 7746000,
+            "checks": 230000,
+            "purchase": 99976000,
+            "sparse": 145238000,
+            "delivery": 4481000,
+            "total": 258449000
+          },
+          {
+            "setup": 9327000,
+            "checks": 364000,
+            "purchase": 114999000,
+            "sparse": 179378000,
+            "delivery": 6487000,
+            "total": 311660000
+          },
+          {
+            "setup": 13542000,
+            "checks": 471000,
+            "purchase": 152182000,
+            "sparse": 236462000,
+            "delivery": 6664000,
+            "total": 410462000
+          }
+        ]
+      },
+      "median_cpu_ns": {
+        "sparse": 484262500,
+        "modal": 209533000,
+        "spectral": 235348500,
+        "staged": 493514500,
+        "exact-rent": 273493500,
+        "certificate-rent": 271013500
+      },
+      "verdict": {
+        "sparse": {
+          "certified": 0,
+          "bought": [],
+          "violations": 0
+        },
+        "modal": {
+          "certified": 0,
+          "bought": [],
+          "violations": 0
+        },
+        "spectral": {
+          "certified": 0,
+          "bought": [],
+          "violations": 0
+        },
+        "staged": {
+          "certified": 0,
+          "bought": [],
+          "violations": 0
+        },
+        "exact-rent": {
+          "certified": 0,
+          "bought": [
+            [
+              97,
+              1,
+              50
+            ],
+            [
+              125,
+              0,
+              50
+            ]
+          ],
+          "violations": 0
+        },
+        "certificate-rent": {
+          "certified": 0,
+          "bought": [
+            [
+              97,
+              1,
+              50
+            ],
+            [
+              125,
+              0,
+              50
+            ]
+          ],
+          "violations": 0
+        }
+      },
+      "shared_offline_verifier_ns": 5190616000
+    }
+  }
+}

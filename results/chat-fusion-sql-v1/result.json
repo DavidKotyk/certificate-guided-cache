@@ -1,0 +1,1222 @@
+{
+  "16000": {
+    "mixed": {
+      "raw_ns": {
+        "scan": [
+          {
+            "setup": 18000,
+            "materialize": 0,
+            "exact_sql": 252415000,
+            "total": 253330000
+          },
+          {
+            "setup": 3000,
+            "materialize": 0,
+            "exact_sql": 282939000,
+            "total": 283895000
+          },
+          {
+            "setup": 3000,
+            "materialize": 0,
+            "exact_sql": 245166000,
+            "total": 245693000
+          },
+          {
+            "setup": 2000,
+            "materialize": 0,
+            "exact_sql": 236298000,
+            "total": 236919000
+          },
+          {
+            "setup": 2000,
+            "materialize": 0,
+            "exact_sql": 282634000,
+            "total": 283628000
+          },
+          {
+            "setup": 1000,
+            "materialize": 0,
+            "exact_sql": 212690000,
+            "total": 213170000
+          }
+        ],
+        "covering-index": [
+          {
+            "setup": 28844000,
+            "materialize": 0,
+            "exact_sql": 110926000,
+            "total": 140305000
+          },
+          {
+            "setup": 26689000,
+            "materialize": 0,
+            "exact_sql": 126781000,
+            "total": 154125000
+          },
+          {
+            "setup": 27845000,
+            "materialize": 0,
+            "exact_sql": 124794000,
+            "total": 153111000
+          },
+          {
+            "setup": 30604000,
+            "materialize": 0,
+            "exact_sql": 134165000,
+            "total": 165375000
+          },
+          {
+            "setup": 30330000,
+            "materialize": 0,
+            "exact_sql": 106472000,
+            "total": 137314000
+          },
+          {
+            "setup": 25011000,
+            "materialize": 0,
+            "exact_sql": 96865000,
+            "total": 122279000
+          }
+        ],
+        "eager-sorted": [
+          {
+            "setup": 32507000,
+            "materialize": 0,
+            "exact_sql": 0,
+            "total": 32635000
+          },
+          {
+            "setup": 33988000,
+            "materialize": 0,
+            "exact_sql": 0,
+            "total": 34121000
+          },
+          {
+            "setup": 37604000,
+            "materialize": 0,
+            "exact_sql": 0,
+            "total": 37740000
+          },
+          {
+            "setup": 39828000,
+            "materialize": 0,
+            "exact_sql": 0,
+            "total": 39966000
+          },
+          {
+            "setup": 31925000,
+            "materialize": 0,
+            "exact_sql": 0,
+            "total": 32061000
+          },
+          {
+            "setup": 27869000,
+            "materialize": 0,
+            "exact_sql": 0,
+            "total": 27982000
+          }
+        ],
+        "certificates": [
+          {
+            "setup": 6964000,
+            "materialize": 0,
+            "exact_sql": 134469000,
+            "total": 141936000
+          },
+          {
+            "setup": 7011000,
+            "materialize": 0,
+            "exact_sql": 149748000,
+            "total": 157685000
+          },
+          {
+            "setup": 6686000,
+            "materialize": 0,
+            "exact_sql": 145253000,
+            "total": 152521000
+          },
+          {
+            "setup": 5409000,
+            "materialize": 0,
+            "exact_sql": 116742000,
+            "total": 122481000
+          },
+          {
+            "setup": 7136000,
+            "materialize": 0,
+            "exact_sql": 109261000,
+            "total": 116699000
+          },
+          {
+            "setup": 5352000,
+            "materialize": 0,
+            "exact_sql": 107243000,
+            "total": 112882000
+          }
+        ],
+        "exact-rent": [
+          {
+            "setup": 2000,
+            "materialize": 31764000,
+            "exact_sql": 40033000,
+            "total": 72130000
+          },
+          {
+            "setup": 2000,
+            "materialize": 41918000,
+            "exact_sql": 38969000,
+            "total": 81301000
+          },
+          {
+            "setup": 1000,
+            "materialize": 37587000,
+            "exact_sql": 35088000,
+            "total": 72944000
+          },
+          {
+            "setup": 2000,
+            "materialize": 30857000,
+            "exact_sql": 36856000,
+            "total": 68026000
+          },
+          {
+            "setup": 4000,
+            "materialize": 35283000,
+            "exact_sql": 39272000,
+            "total": 74924000
+          },
+          {
+            "setup": 2000,
+            "materialize": 29336000,
+            "exact_sql": 35637000,
+            "total": 65295000
+          }
+        ],
+        "certificate-rent": [
+          {
+            "setup": 6055000,
+            "materialize": 17396000,
+            "exact_sql": 19972000,
+            "total": 43670000
+          },
+          {
+            "setup": 7889000,
+            "materialize": 21353000,
+            "exact_sql": 20860000,
+            "total": 50453000
+          },
+          {
+            "setup": 5900000,
+            "materialize": 22306000,
+            "exact_sql": 22369000,
+            "total": 50804000
+          },
+          {
+            "setup": 5662000,
+            "materialize": 20152000,
+            "exact_sql": 24541000,
+            "total": 50636000
+          },
+          {
+            "setup": 7038000,
+            "materialize": 15546000,
+            "exact_sql": 24674000,
+            "total": 47520000
+          },
+          {
+            "setup": 5899000,
+            "materialize": 14958000,
+            "exact_sql": 18607000,
+            "total": 39621000
+          }
+        ]
+      },
+      "median_ns": {
+        "scan": 249511500,
+        "covering-index": 146708000,
+        "eager-sorted": 33378000,
+        "certificates": 132208500,
+        "exact-rent": 72537000,
+        "certificate-rent": 48986500
+      },
+      "decisions": {
+        "scan": {
+          "certified": 0,
+          "promotions": []
+        },
+        "covering-index": {
+          "certified": 0,
+          "promotions": []
+        },
+        "eager-sorted": {
+          "certified": 0,
+          "promotions": []
+        },
+        "certificates": {
+          "certified": 166,
+          "promotions": []
+        },
+        "exact-rent": {
+          "certified": 0,
+          "promotions": [
+            [
+              29,
+              0,
+              14
+            ],
+            [
+              40,
+              1,
+              14
+            ],
+            [
+              127,
+              2,
+              14
+            ],
+            [
+              131,
+              3,
+              14
+            ]
+          ]
+        },
+        "certificate-rent": {
+          "certified": 166,
+          "promotions": [
+            [
+              40,
+              1,
+              14
+            ],
+            [
+              131,
+              3,
+              14
+            ]
+          ]
+        }
+      },
+      "requests_per_arm": 320
+    },
+    "no-certificate": {
+      "raw_ns": {
+        "scan": [
+          {
+            "setup": 6000,
+            "materialize": 0,
+            "exact_sql": 248423000,
+            "total": 249278000
+          },
+          {
+            "setup": 3000,
+            "materialize": 0,
+            "exact_sql": 226873000,
+            "total": 227478000
+          },
+          {
+            "setup": 4000,
+            "materialize": 0,
+            "exact_sql": 241908000,
+            "total": 242530000
+          },
+          {
+            "setup": 3000,
+            "materialize": 0,
+            "exact_sql": 245892000,
+            "total": 246625000
+          },
+          {
+            "setup": 3000,
+            "materialize": 0,
+            "exact_sql": 248585000,
+            "total": 249355000
+          },
+          {
+            "setup": 3000,
+            "materialize": 0,
+            "exact_sql": 253953000,
+            "total": 254835000
+          }
+        ],
+        "covering-index": [
+          {
+            "setup": 28683000,
+            "materialize": 0,
+            "exact_sql": 68691000,
+            "total": 97789000
+          },
+          {
+            "setup": 27754000,
+            "materialize": 0,
+            "exact_sql": 69932000,
+            "total": 98128000
+          },
+          {
+            "setup": 27109000,
+            "materialize": 0,
+            "exact_sql": 67121000,
+            "total": 94613000
+          },
+          {
+            "setup": 27838000,
+            "materialize": 0,
+            "exact_sql": 71292000,
+            "total": 99620000
+          },
+          {
+            "setup": 28275000,
+            "materialize": 0,
+            "exact_sql": 69717000,
+            "total": 98437000
+          },
+          {
+            "setup": 26218000,
+            "materialize": 0,
+            "exact_sql": 65512000,
+            "total": 92110000
+          }
+        ],
+        "eager-sorted": [
+          {
+            "setup": 30830000,
+            "materialize": 0,
+            "exact_sql": 0,
+            "total": 31042000
+          },
+          {
+            "setup": 31409000,
+            "materialize": 0,
+            "exact_sql": 0,
+            "total": 31599000
+          },
+          {
+            "setup": 30382000,
+            "materialize": 0,
+            "exact_sql": 0,
+            "total": 30566000
+          },
+          {
+            "setup": 32150000,
+            "materialize": 0,
+            "exact_sql": 0,
+            "total": 32338000
+          },
+          {
+            "setup": 32056000,
+            "materialize": 0,
+            "exact_sql": 0,
+            "total": 32288000
+          },
+          {
+            "setup": 29497000,
+            "materialize": 0,
+            "exact_sql": 0,
+            "total": 29681000
+          }
+        ],
+        "certificates": [
+          {
+            "setup": 5874000,
+            "materialize": 0,
+            "exact_sql": 244701000,
+            "total": 251497000
+          },
+          {
+            "setup": 6344000,
+            "materialize": 0,
+            "exact_sql": 244183000,
+            "total": 251289000
+          },
+          {
+            "setup": 5864000,
+            "materialize": 0,
+            "exact_sql": 227180000,
+            "total": 233697000
+          },
+          {
+            "setup": 7061000,
+            "materialize": 0,
+            "exact_sql": 249117000,
+            "total": 256872000
+          },
+          {
+            "setup": 6739000,
+            "materialize": 0,
+            "exact_sql": 251606000,
+            "total": 259224000
+          },
+          {
+            "setup": 5500000,
+            "materialize": 0,
+            "exact_sql": 231834000,
+            "total": 237991000
+          }
+        ],
+        "exact-rent": [
+          {
+            "setup": 2000,
+            "materialize": 30871000,
+            "exact_sql": 39274000,
+            "total": 70506000
+          },
+          {
+            "setup": 4000,
+            "materialize": 29245000,
+            "exact_sql": 37052000,
+            "total": 66622000
+          },
+          {
+            "setup": 2000,
+            "materialize": 30545000,
+            "exact_sql": 38840000,
+            "total": 69754000
+          },
+          {
+            "setup": 2000,
+            "materialize": 31469000,
+            "exact_sql": 40676000,
+            "total": 72533000
+          },
+          {
+            "setup": 2000,
+            "materialize": 32253000,
+            "exact_sql": 39346000,
+            "total": 71967000
+          },
+          {
+            "setup": 3000,
+            "materialize": 29313000,
+            "exact_sql": 37134000,
+            "total": 66758000
+          }
+        ],
+        "certificate-rent": [
+          {
+            "setup": 6311000,
+            "materialize": 32172000,
+            "exact_sql": 41669000,
+            "total": 80587000
+          },
+          {
+            "setup": 5740000,
+            "materialize": 28941000,
+            "exact_sql": 36835000,
+            "total": 71860000
+          },
+          {
+            "setup": 5731000,
+            "materialize": 31924000,
+            "exact_sql": 41924000,
+            "total": 79999000
+          },
+          {
+            "setup": 6385000,
+            "materialize": 31901000,
+            "exact_sql": 40609000,
+            "total": 79280000
+          },
+          {
+            "setup": 6787000,
+            "materialize": 32785000,
+            "exact_sql": 39847000,
+            "total": 79805000
+          },
+          {
+            "setup": 6538000,
+            "materialize": 31823000,
+            "exact_sql": 41397000,
+            "total": 80235000
+          }
+        ]
+      },
+      "median_ns": {
+        "scan": 247951500,
+        "covering-index": 97958500,
+        "eager-sorted": 31320500,
+        "certificates": 251393000,
+        "exact-rent": 70130000,
+        "certificate-rent": 79902000
+      },
+      "decisions": {
+        "scan": {
+          "certified": 0,
+          "promotions": []
+        },
+        "covering-index": {
+          "certified": 0,
+          "promotions": []
+        },
+        "eager-sorted": {
+          "certified": 0,
+          "promotions": []
+        },
+        "certificates": {
+          "certified": 0,
+          "promotions": []
+        },
+        "exact-rent": {
+          "certified": 0,
+          "promotions": [
+            [
+              38,
+              1,
+              14
+            ],
+            [
+              39,
+              0,
+              14
+            ],
+            [
+              86,
+              2,
+              14
+            ],
+            [
+              122,
+              3,
+              14
+            ]
+          ]
+        },
+        "certificate-rent": {
+          "certified": 0,
+          "promotions": [
+            [
+              38,
+              1,
+              14
+            ],
+            [
+              39,
+              0,
+              14
+            ],
+            [
+              86,
+              2,
+              14
+            ],
+            [
+              122,
+              3,
+              14
+            ]
+          ]
+        }
+      },
+      "requests_per_arm": 320
+    }
+  },
+  "64000": {
+    "mixed": {
+      "raw_ns": {
+        "scan": [
+          {
+            "setup": 7000,
+            "materialize": 0,
+            "exact_sql": 854188000,
+            "total": 855316000
+          },
+          {
+            "setup": 4000,
+            "materialize": 0,
+            "exact_sql": 757671000,
+            "total": 758471000
+          },
+          {
+            "setup": 4000,
+            "materialize": 0,
+            "exact_sql": 769611000,
+            "total": 770762000
+          },
+          {
+            "setup": 3000,
+            "materialize": 0,
+            "exact_sql": 719207000,
+            "total": 720121000
+          },
+          {
+            "setup": 3000,
+            "materialize": 0,
+            "exact_sql": 734860000,
+            "total": 735905000
+          },
+          {
+            "setup": 8000,
+            "materialize": 0,
+            "exact_sql": 800756000,
+            "total": 802264000
+          }
+        ],
+        "covering-index": [
+          {
+            "setup": 119752000,
+            "materialize": 0,
+            "exact_sql": 362381000,
+            "total": 482629000
+          },
+          {
+            "setup": 128527000,
+            "materialize": 0,
+            "exact_sql": 401816000,
+            "total": 531091000
+          },
+          {
+            "setup": 123948000,
+            "materialize": 0,
+            "exact_sql": 341454000,
+            "total": 466059000
+          },
+          {
+            "setup": 115523000,
+            "materialize": 0,
+            "exact_sql": 351596000,
+            "total": 467794000
+          },
+          {
+            "setup": 104176000,
+            "materialize": 0,
+            "exact_sql": 325803000,
+            "total": 430539000
+          },
+          {
+            "setup": 115245000,
+            "materialize": 0,
+            "exact_sql": 325354000,
+            "total": 441100000
+          }
+        ],
+        "eager-sorted": [
+          {
+            "setup": 109826000,
+            "materialize": 0,
+            "exact_sql": 0,
+            "total": 109983000
+          },
+          {
+            "setup": 128511000,
+            "materialize": 0,
+            "exact_sql": 0,
+            "total": 128686000
+          },
+          {
+            "setup": 117831000,
+            "materialize": 0,
+            "exact_sql": 0,
+            "total": 118015000
+          },
+          {
+            "setup": 99359000,
+            "materialize": 0,
+            "exact_sql": 0,
+            "total": 99504000
+          },
+          {
+            "setup": 100502000,
+            "materialize": 0,
+            "exact_sql": 0,
+            "total": 100646000
+          },
+          {
+            "setup": 99884000,
+            "materialize": 0,
+            "exact_sql": 0,
+            "total": 100046000
+          }
+        ],
+        "certificates": [
+          {
+            "setup": 20276000,
+            "materialize": 0,
+            "exact_sql": 405268000,
+            "total": 426073000
+          },
+          {
+            "setup": 21718000,
+            "materialize": 0,
+            "exact_sql": 447382000,
+            "total": 469694000
+          },
+          {
+            "setup": 21704000,
+            "materialize": 0,
+            "exact_sql": 426589000,
+            "total": 448961000
+          },
+          {
+            "setup": 19624000,
+            "materialize": 0,
+            "exact_sql": 372283000,
+            "total": 392396000
+          },
+          {
+            "setup": 17974000,
+            "materialize": 0,
+            "exact_sql": 355801000,
+            "total": 374304000
+          },
+          {
+            "setup": 17958000,
+            "materialize": 0,
+            "exact_sql": 353817000,
+            "total": 372217000
+          }
+        ],
+        "exact-rent": [
+          {
+            "setup": 1000,
+            "materialize": 129684000,
+            "exact_sql": 165076000,
+            "total": 295221000
+          },
+          {
+            "setup": 3000,
+            "materialize": 123017000,
+            "exact_sql": 156393000,
+            "total": 279874000
+          },
+          {
+            "setup": 3000,
+            "materialize": 108282000,
+            "exact_sql": 144588000,
+            "total": 253255000
+          },
+          {
+            "setup": 9000,
+            "materialize": 106719000,
+            "exact_sql": 141052000,
+            "total": 248131000
+          },
+          {
+            "setup": 4000,
+            "materialize": 101091000,
+            "exact_sql": 129644000,
+            "total": 231102000
+          },
+          {
+            "setup": 2000,
+            "materialize": 104502000,
+            "exact_sql": 130203000,
+            "total": 235181000
+          }
+        ],
+        "certificate-rent": [
+          {
+            "setup": 21771000,
+            "materialize": 60761000,
+            "exact_sql": 83083000,
+            "total": 165907000
+          },
+          {
+            "setup": 20350000,
+            "materialize": 57297000,
+            "exact_sql": 78553000,
+            "total": 156538000
+          },
+          {
+            "setup": 20338000,
+            "materialize": 52790000,
+            "exact_sql": 77530000,
+            "total": 150935000
+          },
+          {
+            "setup": 17979000,
+            "materialize": 50118000,
+            "exact_sql": 67989000,
+            "total": 136341000
+          },
+          {
+            "setup": 17697000,
+            "materialize": 49914000,
+            "exact_sql": 67634000,
+            "total": 135487000
+          },
+          {
+            "setup": 17970000,
+            "materialize": 53603000,
+            "exact_sql": 69907000,
+            "total": 141880000
+          }
+        ]
+      },
+      "median_ns": {
+        "scan": 764616500,
+        "covering-index": 466926500,
+        "eager-sorted": 105314500,
+        "certificates": 409234500,
+        "exact-rent": 250693000,
+        "certificate-rent": 146407500
+      },
+      "decisions": {
+        "scan": {
+          "certified": 0,
+          "promotions": []
+        },
+        "covering-index": {
+          "certified": 0,
+          "promotions": []
+        },
+        "eager-sorted": {
+          "certified": 0,
+          "promotions": []
+        },
+        "certificates": {
+          "certified": 166,
+          "promotions": []
+        },
+        "exact-rent": {
+          "certified": 0,
+          "promotions": [
+            [
+              27,
+              1,
+              16
+            ],
+            [
+              39,
+              0,
+              16
+            ],
+            [
+              133,
+              2,
+              16
+            ],
+            [
+              153,
+              3,
+              16
+            ]
+          ]
+        },
+        "certificate-rent": {
+          "certified": 166,
+          "promotions": [
+            [
+              27,
+              1,
+              16
+            ],
+            [
+              153,
+              3,
+              16
+            ]
+          ]
+        }
+      },
+      "requests_per_arm": 320
+    },
+    "no-certificate": {
+      "raw_ns": {
+        "scan": [
+          {
+            "setup": 7000,
+            "materialize": 0,
+            "exact_sql": 735629000,
+            "total": 736466000
+          },
+          {
+            "setup": 8000,
+            "materialize": 0,
+            "exact_sql": 718192000,
+            "total": 718965000
+          },
+          {
+            "setup": 5000,
+            "materialize": 0,
+            "exact_sql": 739583000,
+            "total": 740438000
+          },
+          {
+            "setup": 7000,
+            "materialize": 0,
+            "exact_sql": 721663000,
+            "total": 722421000
+          },
+          {
+            "setup": 4000,
+            "materialize": 0,
+            "exact_sql": 721706000,
+            "total": 722381000
+          },
+          {
+            "setup": 13000,
+            "materialize": 0,
+            "exact_sql": 924948000,
+            "total": 927499000
+          }
+        ],
+        "covering-index": [
+          {
+            "setup": 103130000,
+            "materialize": 0,
+            "exact_sql": 203262000,
+            "total": 306828000
+          },
+          {
+            "setup": 103104000,
+            "materialize": 0,
+            "exact_sql": 201630000,
+            "total": 305142000
+          },
+          {
+            "setup": 104789000,
+            "materialize": 0,
+            "exact_sql": 200528000,
+            "total": 305742000
+          },
+          {
+            "setup": 104519000,
+            "materialize": 0,
+            "exact_sql": 204475000,
+            "total": 309483000
+          },
+          {
+            "setup": 103615000,
+            "materialize": 0,
+            "exact_sql": 204794000,
+            "total": 308886000
+          },
+          {
+            "setup": 154302000,
+            "materialize": 0,
+            "exact_sql": 268201000,
+            "total": 423799000
+          }
+        ],
+        "eager-sorted": [
+          {
+            "setup": 100022000,
+            "materialize": 0,
+            "exact_sql": 0,
+            "total": 100268000
+          },
+          {
+            "setup": 97625000,
+            "materialize": 0,
+            "exact_sql": 0,
+            "total": 97860000
+          },
+          {
+            "setup": 102317000,
+            "materialize": 0,
+            "exact_sql": 0,
+            "total": 102608000
+          },
+          {
+            "setup": 108681000,
+            "materialize": 0,
+            "exact_sql": 0,
+            "total": 109006000
+          },
+          {
+            "setup": 111015000,
+            "materialize": 0,
+            "exact_sql": 0,
+            "total": 111294000
+          },
+          {
+            "setup": 135383000,
+            "materialize": 0,
+            "exact_sql": 0,
+            "total": 135720000
+          }
+        ],
+        "certificates": [
+          {
+            "setup": 17784000,
+            "materialize": 0,
+            "exact_sql": 765096000,
+            "total": 784058000
+          },
+          {
+            "setup": 17741000,
+            "materialize": 0,
+            "exact_sql": 731923000,
+            "total": 750468000
+          },
+          {
+            "setup": 19774000,
+            "materialize": 0,
+            "exact_sql": 775847000,
+            "total": 796677000
+          },
+          {
+            "setup": 17537000,
+            "materialize": 0,
+            "exact_sql": 729941000,
+            "total": 748253000
+          },
+          {
+            "setup": 19108000,
+            "materialize": 0,
+            "exact_sql": 922778000,
+            "total": 944307000
+          },
+          {
+            "setup": 20752000,
+            "materialize": 0,
+            "exact_sql": 870602000,
+            "total": 893625000
+          }
+        ],
+        "exact-rent": [
+          {
+            "setup": 2000,
+            "materialize": 102021000,
+            "exact_sql": 141367000,
+            "total": 243922000
+          },
+          {
+            "setup": 3000,
+            "materialize": 111971000,
+            "exact_sql": 142773000,
+            "total": 255369000
+          },
+          {
+            "setup": 1000,
+            "materialize": 98745000,
+            "exact_sql": 133982000,
+            "total": 233144000
+          },
+          {
+            "setup": 2000,
+            "materialize": 109521000,
+            "exact_sql": 142541000,
+            "total": 252689000
+          },
+          {
+            "setup": 8000,
+            "materialize": 106397000,
+            "exact_sql": 141757000,
+            "total": 248791000
+          },
+          {
+            "setup": 11000,
+            "materialize": 150248000,
+            "exact_sql": 176964000,
+            "total": 328191000
+          }
+        ],
+        "certificate-rent": [
+          {
+            "setup": 17959000,
+            "materialize": 98080000,
+            "exact_sql": 138084000,
+            "total": 254563000
+          },
+          {
+            "setup": 19948000,
+            "materialize": 101854000,
+            "exact_sql": 142037000,
+            "total": 264382000
+          },
+          {
+            "setup": 17740000,
+            "materialize": 97975000,
+            "exact_sql": 135820000,
+            "total": 251981000
+          },
+          {
+            "setup": 18145000,
+            "materialize": 103810000,
+            "exact_sql": 142842000,
+            "total": 265398000
+          },
+          {
+            "setup": 17735000,
+            "materialize": 99194000,
+            "exact_sql": 139380000,
+            "total": 256845000
+          },
+          {
+            "setup": 22842000,
+            "materialize": 132112000,
+            "exact_sql": 170898000,
+            "total": 326847000
+          }
+        ]
+      },
+      "median_ns": {
+        "scan": 729443500,
+        "covering-index": 307857000,
+        "eager-sorted": 105807000,
+        "certificates": 790367500,
+        "exact-rent": 250740000,
+        "certificate-rent": 260613500
+      },
+      "decisions": {
+        "scan": {
+          "certified": 0,
+          "promotions": []
+        },
+        "covering-index": {
+          "certified": 0,
+          "promotions": []
+        },
+        "eager-sorted": {
+          "certified": 0,
+          "promotions": []
+        },
+        "certificates": {
+          "certified": 0,
+          "promotions": []
+        },
+        "exact-rent": {
+          "certified": 0,
+          "promotions": [
+            [
+              38,
+              1,
+              16
+            ],
+            [
+              50,
+              0,
+              16
+            ],
+            [
+              159,
+              2,
+              16
+            ],
+            [
+              188,
+              3,
+              16
+            ]
+          ]
+        },
+        "certificate-rent": {
+          "certified": 0,
+          "promotions": [
+            [
+              38,
+              1,
+              16
+            ],
+            [
+              50,
+              0,
+              16
+            ],
+            [
+              159,
+              2,
+              16
+            ],
+            [
+              188,
+              3,
+              16
+            ]
+          ]
+        }
+      },
+      "requests_per_arm": 320
+    }
+  }
+}

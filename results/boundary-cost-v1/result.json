@@ -1,0 +1,5861 @@
+{
+  "graphs": {
+    "12": {
+      "median_cpu_ns": {
+        "staged": [
+          {
+            "setup": 2863000,
+            "certificate": 5000,
+            "fallback": 291000,
+            "execution": 14000,
+            "requests": 4,
+            "total": 3143000
+          },
+          {
+            "setup": 2863000,
+            "certificate": 12000,
+            "fallback": 572000,
+            "execution": 42000,
+            "requests": 12,
+            "total": 3511000
+          },
+          {
+            "setup": 2863000,
+            "certificate": 25000,
+            "fallback": 2302000,
+            "execution": 94000,
+            "requests": 32,
+            "total": 5256000
+          },
+          {
+            "setup": 2863000,
+            "certificate": 45000,
+            "fallback": 4609000,
+            "execution": 185000,
+            "requests": 64,
+            "total": 7564000
+          },
+          {
+            "setup": 2863000,
+            "certificate": 81000,
+            "fallback": 8321000,
+            "execution": 368000,
+            "requests": 128,
+            "total": 11573000
+          },
+          {
+            "setup": 2863000,
+            "certificate": 170000,
+            "fallback": 18893000,
+            "execution": 681000,
+            "requests": 256,
+            "total": 22690000
+          },
+          {
+            "setup": 2863000,
+            "certificate": 302000,
+            "fallback": 37330000,
+            "execution": 1367000,
+            "requests": 512,
+            "total": 41798000
+          }
+        ],
+        "spectral": [
+          {
+            "setup": 12245000,
+            "certificate": 5000,
+            "fallback": 12000,
+            "execution": 15000,
+            "requests": 4,
+            "total": 12274000
+          },
+          {
+            "setup": 12245000,
+            "certificate": 10000,
+            "fallback": 20000,
+            "execution": 41000,
+            "requests": 12,
+            "total": 12315000
+          },
+          {
+            "setup": 12245000,
+            "certificate": 25000,
+            "fallback": 74000,
+            "execution": 88000,
+            "requests": 32,
+            "total": 12428000
+          },
+          {
+            "setup": 12245000,
+            "certificate": 49000,
+            "fallback": 145000,
+            "execution": 166000,
+            "requests": 64,
+            "total": 12599000
+          },
+          {
+            "setup": 12245000,
+            "certificate": 86000,
+            "fallback": 260000,
+            "execution": 334000,
+            "requests": 128,
+            "total": 12917000
+          },
+          {
+            "setup": 12245000,
+            "certificate": 162000,
+            "fallback": 569000,
+            "execution": 641000,
+            "requests": 256,
+            "total": 13599000
+          },
+          {
+            "setup": 12245000,
+            "certificate": 327000,
+            "fallback": 1119000,
+            "execution": 1285000,
+            "requests": 512,
+            "total": 14945000
+          }
+        ],
+        "direct-sparse": [
+          {
+            "setup": 1671000,
+            "certificate": 0,
+            "fallback": 0,
+            "execution": 1017000,
+            "requests": 4,
+            "total": 2735000
+          },
+          {
+            "setup": 1671000,
+            "certificate": 0,
+            "fallback": 0,
+            "execution": 2892000,
+            "requests": 12,
+            "total": 4553000
+          },
+          {
+            "setup": 1671000,
+            "certificate": 0,
+            "fallback": 0,
+            "execution": 7372000,
+            "requests": 32,
+            "total": 8962000
+          },
+          {
+            "setup": 1671000,
+            "certificate": 0,
+            "fallback": 0,
+            "execution": 14823000,
+            "requests": 64,
+            "total": 16484000
+          },
+          {
+            "setup": 1671000,
+            "certificate": 0,
+            "fallback": 0,
+            "execution": 29859000,
+            "requests": 128,
+            "total": 31530000
+          },
+          {
+            "setup": 1671000,
+            "certificate": 0,
+            "fallback": 0,
+            "execution": 58974000,
+            "requests": 256,
+            "total": 60635000
+          },
+          {
+            "setup": 1671000,
+            "certificate": 0,
+            "fallback": 0,
+            "execution": 116123000,
+            "requests": 512,
+            "total": 117977000
+          }
+        ],
+        "direct-modal": [
+          {
+            "setup": 9961000,
+            "certificate": 0,
+            "fallback": 0,
+            "execution": 52000,
+            "requests": 4,
+            "total": 10013000
+          },
+          {
+            "setup": 9961000,
+            "certificate": 0,
+            "fallback": 0,
+            "execution": 112000,
+            "requests": 12,
+            "total": 10068000
+          },
+          {
+            "setup": 9961000,
+            "certificate": 0,
+            "fallback": 0,
+            "execution": 254000,
+            "requests": 32,
+            "total": 10206000
+          },
+          {
+            "setup": 9961000,
+            "certificate": 0,
+            "fallback": 0,
+            "execution": 472000,
+            "requests": 64,
+            "total": 10426000
+          },
+          {
+            "setup": 9961000,
+            "certificate": 0,
+            "fallback": 0,
+            "execution": 913000,
+            "requests": 128,
+            "total": 10861000
+          },
+          {
+            "setup": 9961000,
+            "certificate": 0,
+            "fallback": 0,
+            "execution": 1803000,
+            "requests": 256,
+            "total": 11813000
+          },
+          {
+            "setup": 9961000,
+            "certificate": 0,
+            "fallback": 0,
+            "execution": 3535000,
+            "requests": 512,
+            "total": 13561000
+          }
+        ]
+      },
+      "raw_trials": {
+        "staged": [
+          [
+            {
+              "setup": 5406000,
+              "certificate": 8000,
+              "fallback": 360000,
+              "execution": 17000,
+              "requests": 4,
+              "total": 5791000
+            },
+            {
+              "setup": 5406000,
+              "certificate": 18000,
+              "fallback": 627000,
+              "execution": 51000,
+              "requests": 12,
+              "total": 6102000
+            },
+            {
+              "setup": 5406000,
+              "certificate": 33000,
+              "fallback": 2305000,
+              "execution": 102000,
+              "requests": 32,
+              "total": 7846000
+            },
+            {
+              "setup": 5406000,
+              "certificate": 58000,
+              "fallback": 4862000,
+              "execution": 199000,
+              "requests": 64,
+              "total": 10525000
+            },
+            {
+              "setup": 5406000,
+              "certificate": 112000,
+              "fallback": 9549000,
+              "execution": 430000,
+              "requests": 128,
+              "total": 15497000
+            },
+            {
+              "setup": 5406000,
+              "certificate": 213000,
+              "fallback": 20354000,
+              "execution": 813000,
+              "requests": 256,
+              "total": 26786000
+            },
+            {
+              "setup": 5406000,
+              "certificate": 378000,
+              "fallback": 39566000,
+              "execution": 1495000,
+              "requests": 512,
+              "total": 46845000
+            }
+          ],
+          [
+            {
+              "setup": 4696000,
+              "certificate": 5000,
+              "fallback": 590000,
+              "execution": 18000,
+              "requests": 4,
+              "total": 5309000
+            },
+            {
+              "setup": 4696000,
+              "certificate": 16000,
+              "fallback": 890000,
+              "execution": 88000,
+              "requests": 12,
+              "total": 5690000
+            },
+            {
+              "setup": 4696000,
+              "certificate": 34000,
+              "fallback": 2695000,
+              "execution": 143000,
+              "requests": 32,
+              "total": 7568000
+            },
+            {
+              "setup": 4696000,
+              "certificate": 63000,
+              "fallback": 5270000,
+              "execution": 249000,
+              "requests": 64,
+              "total": 10278000
+            },
+            {
+              "setup": 4696000,
+              "certificate": 105000,
+              "fallback": 9297000,
+              "execution": 436000,
+              "requests": 128,
+              "total": 14534000
+            },
+            {
+              "setup": 4696000,
+              "certificate": 195000,
+              "fallback": 20903000,
+              "execution": 812000,
+              "requests": 256,
+              "total": 26606000
+            },
+            {
+              "setup": 4696000,
+              "certificate": 360000,
+              "fallback": 39980000,
+              "execution": 1519000,
+              "requests": 512,
+              "total": 46555000
+            }
+          ],
+          [
+            {
+              "setup": 2947000,
+              "certificate": 6000,
+              "fallback": 309000,
+              "execution": 14000,
+              "requests": 4,
+              "total": 3276000
+            },
+            {
+              "setup": 2947000,
+              "certificate": 13000,
+              "fallback": 572000,
+              "execution": 42000,
+              "requests": 12,
+              "total": 3574000
+            },
+            {
+              "setup": 2947000,
+              "certificate": 25000,
+              "fallback": 2194000,
+              "execution": 90000,
+              "requests": 32,
+              "total": 5256000
+            },
+            {
+              "setup": 2947000,
+              "certificate": 45000,
+              "fallback": 4369000,
+              "execution": 173000,
+              "requests": 64,
+              "total": 7534000
+            },
+            {
+              "setup": 2947000,
+              "certificate": 87000,
+              "fallback": 8041000,
+              "execution": 340000,
+              "requests": 128,
+              "total": 11415000
+            },
+            {
+              "setup": 2947000,
+              "certificate": 182000,
+              "fallback": 18893000,
+              "execution": 668000,
+              "requests": 256,
+              "total": 22690000
+            },
+            {
+              "setup": 2947000,
+              "certificate": 346000,
+              "fallback": 38956000,
+              "execution": 1377000,
+              "requests": 512,
+              "total": 43626000
+            }
+          ],
+          [
+            {
+              "setup": 2785000,
+              "certificate": 1000,
+              "fallback": 268000,
+              "execution": 13000,
+              "requests": 4,
+              "total": 3067000
+            },
+            {
+              "setup": 2785000,
+              "certificate": 7000,
+              "fallback": 516000,
+              "execution": 41000,
+              "requests": 12,
+              "total": 3349000
+            },
+            {
+              "setup": 2785000,
+              "certificate": 20000,
+              "fallback": 2086000,
+              "execution": 86000,
+              "requests": 32,
+              "total": 4977000
+            },
+            {
+              "setup": 2785000,
+              "certificate": 33000,
+              "fallback": 4293000,
+              "execution": 171000,
+              "requests": 64,
+              "total": 7282000
+            },
+            {
+              "setup": 2785000,
+              "certificate": 67000,
+              "fallback": 8321000,
+              "execution": 375000,
+              "requests": 128,
+              "total": 11548000
+            },
+            {
+              "setup": 2785000,
+              "certificate": 140000,
+              "fallback": 18277000,
+              "execution": 681000,
+              "requests": 256,
+              "total": 21883000
+            },
+            {
+              "setup": 2785000,
+              "certificate": 279000,
+              "fallback": 36263000,
+              "execution": 1326000,
+              "requests": 512,
+              "total": 40653000
+            }
+          ],
+          [
+            {
+              "setup": 2863000,
+              "certificate": 3000,
+              "fallback": 263000,
+              "execution": 14000,
+              "requests": 4,
+              "total": 3143000
+            },
+            {
+              "setup": 2863000,
+              "certificate": 9000,
+              "fallback": 517000,
+              "execution": 40000,
+              "requests": 12,
+              "total": 3429000
+            },
+            {
+              "setup": 2863000,
+              "certificate": 29000,
+              "fallback": 2094000,
+              "execution": 84000,
+              "requests": 32,
+              "total": 5070000
+            },
+            {
+              "setup": 2863000,
+              "certificate": 46000,
+              "fallback": 4476000,
+              "execution": 177000,
+              "requests": 64,
+              "total": 7562000
+            },
+            {
+              "setup": 2863000,
+              "certificate": 81000,
+              "fallback": 8267000,
+              "execution": 362000,
+              "requests": 128,
+              "total": 11573000
+            },
+            {
+              "setup": 2863000,
+              "certificate": 170000,
+              "fallback": 18001000,
+              "execution": 655000,
+              "requests": 256,
+              "total": 21689000
+            },
+            {
+              "setup": 2863000,
+              "certificate": 302000,
+              "fallback": 36383000,
+              "execution": 1312000,
+              "requests": 512,
+              "total": 40860000
+            }
+          ],
+          [
+            {
+              "setup": 2811000,
+              "certificate": 5000,
+              "fallback": 287000,
+              "execution": 14000,
+              "requests": 4,
+              "total": 3117000
+            },
+            {
+              "setup": 2811000,
+              "certificate": 10000,
+              "fallback": 643000,
+              "execution": 47000,
+              "requests": 12,
+              "total": 3511000
+            },
+            {
+              "setup": 2811000,
+              "certificate": 23000,
+              "fallback": 2494000,
+              "execution": 103000,
+              "requests": 32,
+              "total": 5431000
+            },
+            {
+              "setup": 2811000,
+              "certificate": 40000,
+              "fallback": 4684000,
+              "execution": 185000,
+              "requests": 64,
+              "total": 7720000
+            },
+            {
+              "setup": 2811000,
+              "certificate": 79000,
+              "fallback": 8640000,
+              "execution": 368000,
+              "requests": 128,
+              "total": 11898000
+            },
+            {
+              "setup": 2811000,
+              "certificate": 154000,
+              "fallback": 19067000,
+              "execution": 688000,
+              "requests": 256,
+              "total": 22720000
+            },
+            {
+              "setup": 2811000,
+              "certificate": 290000,
+              "fallback": 37330000,
+              "execution": 1367000,
+              "requests": 512,
+              "total": 41798000
+            }
+          ],
+          [
+            {
+              "setup": 2736000,
+              "certificate": 5000,
+              "fallback": 291000,
+              "execution": 14000,
+              "requests": 4,
+              "total": 3046000
+            },
+            {
+              "setup": 2736000,
+              "certificate": 12000,
+              "fallback": 560000,
+              "execution": 41000,
+              "requests": 12,
+              "total": 3349000
+            },
+            {
+              "setup": 2736000,
+              "certificate": 21000,
+              "fallback": 2302000,
+              "execution": 94000,
+              "requests": 32,
+              "total": 5153000
+            },
+            {
+              "setup": 2736000,
+              "certificate": 32000,
+              "fallback": 4609000,
+              "execution": 187000,
+              "requests": 64,
+              "total": 7564000
+            },
+            {
+              "setup": 2736000,
+              "certificate": 72000,
+              "fallback": 8287000,
+              "execution": 358000,
+              "requests": 128,
+              "total": 11453000
+            },
+            {
+              "setup": 2736000,
+              "certificate": 145000,
+              "fallback": 18752000,
+              "execution": 678000,
+              "requests": 256,
+              "total": 22311000
+            },
+            {
+              "setup": 2736000,
+              "certificate": 289000,
+              "fallback": 36841000,
+              "execution": 1325000,
+              "requests": 512,
+              "total": 41191000
+            }
+          ]
+        ],
+        "spectral": [
+          [
+            {
+              "setup": 14136000,
+              "certificate": 8000,
+              "fallback": 16000,
+              "execution": 18000,
+              "requests": 4,
+              "total": 14178000
+            },
+            {
+              "setup": 14136000,
+              "certificate": 14000,
+              "fallback": 26000,
+              "execution": 46000,
+              "requests": 12,
+              "total": 14222000
+            },
+            {
+              "setup": 14136000,
+              "certificate": 31000,
+              "fallback": 80000,
+              "execution": 96000,
+              "requests": 32,
+              "total": 14343000
+            },
+            {
+              "setup": 14136000,
+              "certificate": 53000,
+              "fallback": 154000,
+              "execution": 178000,
+              "requests": 64,
+              "total": 14521000
+            },
+            {
+              "setup": 14136000,
+              "certificate": 89000,
+              "fallback": 283000,
+              "execution": 351000,
+              "requests": 128,
+              "total": 14859000
+            },
+            {
+              "setup": 14136000,
+              "certificate": 179000,
+              "fallback": 599000,
+              "execution": 660000,
+              "requests": 256,
+              "total": 15574000
+            },
+            {
+              "setup": 14136000,
+              "certificate": 328000,
+              "fallback": 1170000,
+              "execution": 1314000,
+              "requests": 512,
+              "total": 16948000
+            }
+          ],
+          [
+            {
+              "setup": 12530000,
+              "certificate": 6000,
+              "fallback": 12000,
+              "execution": 15000,
+              "requests": 4,
+              "total": 12563000
+            },
+            {
+              "setup": 12530000,
+              "certificate": 9000,
+              "fallback": 21000,
+              "execution": 41000,
+              "requests": 12,
+              "total": 12601000
+            },
+            {
+              "setup": 12530000,
+              "certificate": 25000,
+              "fallback": 75000,
+              "execution": 86000,
+              "requests": 32,
+              "total": 12716000
+            },
+            {
+              "setup": 12530000,
+              "certificate": 43000,
+              "fallback": 145000,
+              "execution": 167000,
+              "requests": 64,
+              "total": 12885000
+            },
+            {
+              "setup": 12530000,
+              "certificate": 84000,
+              "fallback": 277000,
+              "execution": 332000,
+              "requests": 128,
+              "total": 13223000
+            },
+            {
+              "setup": 12530000,
+              "certificate": 162000,
+              "fallback": 589000,
+              "execution": 641000,
+              "requests": 256,
+              "total": 13922000
+            },
+            {
+              "setup": 12530000,
+              "certificate": 320000,
+              "fallback": 1143000,
+              "execution": 1285000,
+              "requests": 512,
+              "total": 15278000
+            }
+          ],
+          [
+            {
+              "setup": 12245000,
+              "certificate": 4000,
+              "fallback": 11000,
+              "execution": 14000,
+              "requests": 4,
+              "total": 12274000
+            },
+            {
+              "setup": 12245000,
+              "certificate": 10000,
+              "fallback": 20000,
+              "execution": 40000,
+              "requests": 12,
+              "total": 12315000
+            },
+            {
+              "setup": 12245000,
+              "certificate": 24000,
+              "fallback": 70000,
+              "execution": 89000,
+              "requests": 32,
+              "total": 12428000
+            },
+            {
+              "setup": 12245000,
+              "certificate": 49000,
+              "fallback": 141000,
+              "execution": 164000,
+              "requests": 64,
+              "total": 12599000
+            },
+            {
+              "setup": 12245000,
+              "certificate": 86000,
+              "fallback": 250000,
+              "execution": 336000,
+              "requests": 128,
+              "total": 12917000
+            },
+            {
+              "setup": 12245000,
+              "certificate": 162000,
+              "fallback": 549000,
+              "execution": 643000,
+              "requests": 256,
+              "total": 13599000
+            },
+            {
+              "setup": 12245000,
+              "certificate": 327000,
+              "fallback": 1100000,
+              "execution": 1273000,
+              "requests": 512,
+              "total": 14945000
+            }
+          ],
+          [
+            {
+              "setup": 11769000,
+              "certificate": 4000,
+              "fallback": 10000,
+              "execution": 16000,
+              "requests": 4,
+              "total": 11799000
+            },
+            {
+              "setup": 11769000,
+              "certificate": 11000,
+              "fallback": 18000,
+              "execution": 42000,
+              "requests": 12,
+              "total": 11840000
+            },
+            {
+              "setup": 11769000,
+              "certificate": 25000,
+              "fallback": 68000,
+              "execution": 88000,
+              "requests": 32,
+              "total": 11950000
+            },
+            {
+              "setup": 11769000,
+              "certificate": 46000,
+              "fallback": 140000,
+              "execution": 166000,
+              "requests": 64,
+              "total": 12121000
+            },
+            {
+              "setup": 11769000,
+              "certificate": 94000,
+              "fallback": 249000,
+              "execution": 333000,
+              "requests": 128,
+              "total": 12445000
+            },
+            {
+              "setup": 11769000,
+              "certificate": 162000,
+              "fallback": 544000,
+              "execution": 638000,
+              "requests": 256,
+              "total": 13113000
+            },
+            {
+              "setup": 11769000,
+              "certificate": 309000,
+              "fallback": 1077000,
+              "execution": 1270000,
+              "requests": 512,
+              "total": 14425000
+            }
+          ],
+          [
+            {
+              "setup": 11610000,
+              "certificate": 5000,
+              "fallback": 13000,
+              "execution": 14000,
+              "requests": 4,
+              "total": 11642000
+            },
+            {
+              "setup": 11610000,
+              "certificate": 9000,
+              "fallback": 22000,
+              "execution": 39000,
+              "requests": 12,
+              "total": 11680000
+            },
+            {
+              "setup": 11610000,
+              "certificate": 33000,
+              "fallback": 74000,
+              "execution": 86000,
+              "requests": 32,
+              "total": 11803000
+            },
+            {
+              "setup": 11610000,
+              "certificate": 53000,
+              "fallback": 148000,
+              "execution": 162000,
+              "requests": 64,
+              "total": 11973000
+            },
+            {
+              "setup": 11610000,
+              "certificate": 92000,
+              "fallback": 260000,
+              "execution": 334000,
+              "requests": 128,
+              "total": 12296000
+            },
+            {
+              "setup": 11610000,
+              "certificate": 182000,
+              "fallback": 569000,
+              "execution": 631000,
+              "requests": 256,
+              "total": 12992000
+            },
+            {
+              "setup": 11610000,
+              "certificate": 363000,
+              "fallback": 1119000,
+              "execution": 1259000,
+              "requests": 512,
+              "total": 14351000
+            }
+          ],
+          [
+            {
+              "setup": 12173000,
+              "certificate": 6000,
+              "fallback": 12000,
+              "execution": 15000,
+              "requests": 4,
+              "total": 12206000
+            },
+            {
+              "setup": 12173000,
+              "certificate": 13000,
+              "fallback": 20000,
+              "execution": 40000,
+              "requests": 12,
+              "total": 12246000
+            },
+            {
+              "setup": 12173000,
+              "certificate": 26000,
+              "fallback": 72000,
+              "execution": 82000,
+              "requests": 32,
+              "total": 12353000
+            },
+            {
+              "setup": 12173000,
+              "certificate": 49000,
+              "fallback": 143000,
+              "execution": 163000,
+              "requests": 64,
+              "total": 12528000
+            },
+            {
+              "setup": 12173000,
+              "certificate": 84000,
+              "fallback": 255000,
+              "execution": 329000,
+              "requests": 128,
+              "total": 12841000
+            },
+            {
+              "setup": 12173000,
+              "certificate": 161000,
+              "fallback": 554000,
+              "execution": 631000,
+              "requests": 256,
+              "total": 13519000
+            },
+            {
+              "setup": 12173000,
+              "certificate": 326000,
+              "fallback": 1088000,
+              "execution": 1287000,
+              "requests": 512,
+              "total": 14874000
+            }
+          ],
+          [
+            {
+              "setup": 12364000,
+              "certificate": 4000,
+              "fallback": 12000,
+              "execution": 15000,
+              "requests": 4,
+              "total": 12395000
+            },
+            {
+              "setup": 12364000,
+              "certificate": 9000,
+              "fallback": 20000,
+              "execution": 43000,
+              "requests": 12,
+              "total": 12436000
+            },
+            {
+              "setup": 12364000,
+              "certificate": 24000,
+              "fallback": 75000,
+              "execution": 91000,
+              "requests": 32,
+              "total": 12554000
+            },
+            {
+              "setup": 12364000,
+              "certificate": 43000,
+              "fallback": 152000,
+              "execution": 173000,
+              "requests": 64,
+              "total": 12732000
+            },
+            {
+              "setup": 12364000,
+              "certificate": 85000,
+              "fallback": 266000,
+              "execution": 348000,
+              "requests": 128,
+              "total": 13063000
+            },
+            {
+              "setup": 12364000,
+              "certificate": 180000,
+              "fallback": 620000,
+              "execution": 664000,
+              "requests": 256,
+              "total": 13828000
+            },
+            {
+              "setup": 12364000,
+              "certificate": 351000,
+              "fallback": 1219000,
+              "execution": 1328000,
+              "requests": 512,
+              "total": 15262000
+            }
+          ]
+        ],
+        "direct-sparse": [
+          [
+            {
+              "setup": 1854000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 1086000,
+              "requests": 4,
+              "total": 2940000
+            },
+            {
+              "setup": 1854000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 3331000,
+              "requests": 12,
+              "total": 5185000
+            },
+            {
+              "setup": 1854000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 7814000,
+              "requests": 32,
+              "total": 9668000
+            },
+            {
+              "setup": 1854000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 15224000,
+              "requests": 64,
+              "total": 17078000
+            },
+            {
+              "setup": 1854000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 30214000,
+              "requests": 128,
+              "total": 32068000
+            },
+            {
+              "setup": 1854000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 59644000,
+              "requests": 256,
+              "total": 61498000
+            },
+            {
+              "setup": 1854000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 116123000,
+              "requests": 512,
+              "total": 117977000
+            }
+          ],
+          [
+            {
+              "setup": 1671000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 1017000,
+              "requests": 4,
+              "total": 2688000
+            },
+            {
+              "setup": 1671000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 2838000,
+              "requests": 12,
+              "total": 4509000
+            },
+            {
+              "setup": 1671000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 7179000,
+              "requests": 32,
+              "total": 8850000
+            },
+            {
+              "setup": 1671000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 14828000,
+              "requests": 64,
+              "total": 16499000
+            },
+            {
+              "setup": 1671000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 29859000,
+              "requests": 128,
+              "total": 31530000
+            },
+            {
+              "setup": 1671000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 60141000,
+              "requests": 256,
+              "total": 61812000
+            },
+            {
+              "setup": 1671000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 121683000,
+              "requests": 512,
+              "total": 123354000
+            }
+          ],
+          [
+            {
+              "setup": 1864000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 1042000,
+              "requests": 4,
+              "total": 2906000
+            },
+            {
+              "setup": 1864000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 4164000,
+              "requests": 12,
+              "total": 6028000
+            },
+            {
+              "setup": 1864000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 12056000,
+              "requests": 32,
+              "total": 13920000
+            },
+            {
+              "setup": 1864000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 19307000,
+              "requests": 64,
+              "total": 21171000
+            },
+            {
+              "setup": 1864000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 33625000,
+              "requests": 128,
+              "total": 35489000
+            },
+            {
+              "setup": 1864000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 63535000,
+              "requests": 256,
+              "total": 65399000
+            },
+            {
+              "setup": 1864000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 120811000,
+              "requests": 512,
+              "total": 122675000
+            }
+          ],
+          [
+            {
+              "setup": 1481000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 965000,
+              "requests": 4,
+              "total": 2446000
+            },
+            {
+              "setup": 1481000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 2766000,
+              "requests": 12,
+              "total": 4247000
+            },
+            {
+              "setup": 1481000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 7372000,
+              "requests": 32,
+              "total": 8853000
+            },
+            {
+              "setup": 1481000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 14146000,
+              "requests": 64,
+              "total": 15627000
+            },
+            {
+              "setup": 1481000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 28257000,
+              "requests": 128,
+              "total": 29738000
+            },
+            {
+              "setup": 1481000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 55840000,
+              "requests": 256,
+              "total": 57321000
+            },
+            {
+              "setup": 1481000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 112163000,
+              "requests": 512,
+              "total": 113644000
+            }
+          ],
+          [
+            {
+              "setup": 1797000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 988000,
+              "requests": 4,
+              "total": 2785000
+            },
+            {
+              "setup": 1797000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 2743000,
+              "requests": 12,
+              "total": 4540000
+            },
+            {
+              "setup": 1797000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 6957000,
+              "requests": 32,
+              "total": 8754000
+            },
+            {
+              "setup": 1797000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 13685000,
+              "requests": 64,
+              "total": 15482000
+            },
+            {
+              "setup": 1797000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 27637000,
+              "requests": 128,
+              "total": 29434000
+            },
+            {
+              "setup": 1797000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 55706000,
+              "requests": 256,
+              "total": 57503000
+            },
+            {
+              "setup": 1797000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 111491000,
+              "requests": 512,
+              "total": 113288000
+            }
+          ],
+          [
+            {
+              "setup": 1661000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 1074000,
+              "requests": 4,
+              "total": 2735000
+            },
+            {
+              "setup": 1661000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 2892000,
+              "requests": 12,
+              "total": 4553000
+            },
+            {
+              "setup": 1661000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 7817000,
+              "requests": 32,
+              "total": 9478000
+            },
+            {
+              "setup": 1661000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 14823000,
+              "requests": 64,
+              "total": 16484000
+            },
+            {
+              "setup": 1661000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 29897000,
+              "requests": 128,
+              "total": 31558000
+            },
+            {
+              "setup": 1661000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 58974000,
+              "requests": 256,
+              "total": 60635000
+            },
+            {
+              "setup": 1661000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 118728000,
+              "requests": 512,
+              "total": 120389000
+            }
+          ],
+          [
+            {
+              "setup": 1613000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 983000,
+              "requests": 4,
+              "total": 2596000
+            },
+            {
+              "setup": 1613000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 2971000,
+              "requests": 12,
+              "total": 4584000
+            },
+            {
+              "setup": 1613000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 7349000,
+              "requests": 32,
+              "total": 8962000
+            },
+            {
+              "setup": 1613000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 14734000,
+              "requests": 64,
+              "total": 16347000
+            },
+            {
+              "setup": 1613000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 29288000,
+              "requests": 128,
+              "total": 30901000
+            },
+            {
+              "setup": 1613000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 57484000,
+              "requests": 256,
+              "total": 59097000
+            },
+            {
+              "setup": 1613000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 115500000,
+              "requests": 512,
+              "total": 117113000
+            }
+          ]
+        ],
+        "direct-modal": [
+          [
+            {
+              "setup": 10035000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 67000,
+              "requests": 4,
+              "total": 10102000
+            },
+            {
+              "setup": 10035000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 124000,
+              "requests": 12,
+              "total": 10159000
+            },
+            {
+              "setup": 10035000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 259000,
+              "requests": 32,
+              "total": 10294000
+            },
+            {
+              "setup": 10035000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 487000,
+              "requests": 64,
+              "total": 10522000
+            },
+            {
+              "setup": 10035000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 915000,
+              "requests": 128,
+              "total": 10950000
+            },
+            {
+              "setup": 10035000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 1791000,
+              "requests": 256,
+              "total": 11826000
+            },
+            {
+              "setup": 10035000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 3544000,
+              "requests": 512,
+              "total": 13579000
+            }
+          ],
+          [
+            {
+              "setup": 11996000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 58000,
+              "requests": 4,
+              "total": 12054000
+            },
+            {
+              "setup": 11996000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 118000,
+              "requests": 12,
+              "total": 12114000
+            },
+            {
+              "setup": 11996000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 261000,
+              "requests": 32,
+              "total": 12257000
+            },
+            {
+              "setup": 11996000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 493000,
+              "requests": 64,
+              "total": 12489000
+            },
+            {
+              "setup": 11996000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 979000,
+              "requests": 128,
+              "total": 12975000
+            },
+            {
+              "setup": 11996000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 1904000,
+              "requests": 256,
+              "total": 13900000
+            },
+            {
+              "setup": 11996000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 3856000,
+              "requests": 512,
+              "total": 15852000
+            }
+          ],
+          [
+            {
+              "setup": 9395000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 36000,
+              "requests": 4,
+              "total": 9431000
+            },
+            {
+              "setup": 9395000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 94000,
+              "requests": 12,
+              "total": 9489000
+            },
+            {
+              "setup": 9395000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 229000,
+              "requests": 32,
+              "total": 9624000
+            },
+            {
+              "setup": 9395000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 441000,
+              "requests": 64,
+              "total": 9836000
+            },
+            {
+              "setup": 9395000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 861000,
+              "requests": 128,
+              "total": 10256000
+            },
+            {
+              "setup": 9395000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 1718000,
+              "requests": 256,
+              "total": 11113000
+            },
+            {
+              "setup": 9395000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 3442000,
+              "requests": 512,
+              "total": 12837000
+            }
+          ],
+          [
+            {
+              "setup": 9575000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 63000,
+              "requests": 4,
+              "total": 9638000
+            },
+            {
+              "setup": 9575000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 127000,
+              "requests": 12,
+              "total": 9702000
+            },
+            {
+              "setup": 9575000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 269000,
+              "requests": 32,
+              "total": 9844000
+            },
+            {
+              "setup": 9575000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 484000,
+              "requests": 64,
+              "total": 10059000
+            },
+            {
+              "setup": 9575000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 913000,
+              "requests": 128,
+              "total": 10488000
+            },
+            {
+              "setup": 9575000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 1754000,
+              "requests": 256,
+              "total": 11329000
+            },
+            {
+              "setup": 9575000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 3462000,
+              "requests": 512,
+              "total": 13037000
+            }
+          ],
+          [
+            {
+              "setup": 9662000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 42000,
+              "requests": 4,
+              "total": 9704000
+            },
+            {
+              "setup": 9662000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 100000,
+              "requests": 12,
+              "total": 9762000
+            },
+            {
+              "setup": 9662000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 232000,
+              "requests": 32,
+              "total": 9894000
+            },
+            {
+              "setup": 9662000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 456000,
+              "requests": 64,
+              "total": 10118000
+            },
+            {
+              "setup": 9662000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 905000,
+              "requests": 128,
+              "total": 10567000
+            },
+            {
+              "setup": 9662000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 1803000,
+              "requests": 256,
+              "total": 11465000
+            },
+            {
+              "setup": 9662000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 3524000,
+              "requests": 512,
+              "total": 13186000
+            }
+          ],
+          [
+            {
+              "setup": 9961000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 52000,
+              "requests": 4,
+              "total": 10013000
+            },
+            {
+              "setup": 9961000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 107000,
+              "requests": 12,
+              "total": 10068000
+            },
+            {
+              "setup": 9961000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 245000,
+              "requests": 32,
+              "total": 10206000
+            },
+            {
+              "setup": 9961000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 465000,
+              "requests": 64,
+              "total": 10426000
+            },
+            {
+              "setup": 9961000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 900000,
+              "requests": 128,
+              "total": 10861000
+            },
+            {
+              "setup": 9961000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 1852000,
+              "requests": 256,
+              "total": 11813000
+            },
+            {
+              "setup": 9961000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 3653000,
+              "requests": 512,
+              "total": 13614000
+            }
+          ],
+          [
+            {
+              "setup": 10026000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 52000,
+              "requests": 4,
+              "total": 10078000
+            },
+            {
+              "setup": 10026000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 112000,
+              "requests": 12,
+              "total": 10138000
+            },
+            {
+              "setup": 10026000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 254000,
+              "requests": 32,
+              "total": 10280000
+            },
+            {
+              "setup": 10026000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 472000,
+              "requests": 64,
+              "total": 10498000
+            },
+            {
+              "setup": 10026000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 915000,
+              "requests": 128,
+              "total": 10941000
+            },
+            {
+              "setup": 10026000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 1805000,
+              "requests": 256,
+              "total": 11831000
+            },
+            {
+              "setup": 10026000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 3535000,
+              "requests": 512,
+              "total": 13561000
+            }
+          ]
+        ]
+      },
+      "proof": {
+        "staged": {
+          "released": 347,
+          "max_error": 0.00652573415105125,
+          "violations": 0
+        },
+        "spectral": {
+          "released": 356,
+          "max_error": 0.009523421131723626,
+          "violations": 0
+        },
+        "direct-sparse": {
+          "released": 0,
+          "max_error": 3.8132879607464995e-15,
+          "violations": 0
+        },
+        "direct-modal": {
+          "released": 0,
+          "max_error": 8.060222891757918e-15,
+          "violations": 0
+        }
+      },
+      "shared_independent_audit_cpu_ns": 211985000,
+      "independent_comparison_cpu_ns_by_arm": {
+        "staged": 8454000,
+        "spectral": 5226000,
+        "direct-sparse": 4927000,
+        "direct-modal": 4930000
+      },
+      "prefix_comparison": [
+        {
+          "requests": 4,
+          "fastest_alternative": "direct-sparse",
+          "staged_vs_fastest_ns": 408000
+        },
+        {
+          "requests": 12,
+          "fastest_alternative": "direct-sparse",
+          "staged_vs_fastest_ns": -1042000
+        },
+        {
+          "requests": 32,
+          "fastest_alternative": "direct-sparse",
+          "staged_vs_fastest_ns": -3706000
+        },
+        {
+          "requests": 64,
+          "fastest_alternative": "direct-modal",
+          "staged_vs_fastest_ns": -2862000
+        },
+        {
+          "requests": 128,
+          "fastest_alternative": "direct-modal",
+          "staged_vs_fastest_ns": 712000
+        },
+        {
+          "requests": 256,
+          "fastest_alternative": "direct-modal",
+          "staged_vs_fastest_ns": 10877000
+        },
+        {
+          "requests": 512,
+          "fastest_alternative": "direct-modal",
+          "staged_vs_fastest_ns": 28237000
+        }
+      ],
+      "sustained_break_even_requests": null,
+      "example": {
+        "request": 0,
+        "scope": [
+          11,
+          24,
+          47,
+          119,
+          143
+        ],
+        "discount": 0.9997693463176781,
+        "tolerance": 0.0001,
+        "error": 9.838969925832158e-06
+      }
+    },
+    "18": {
+      "median_cpu_ns": {
+        "staged": [
+          {
+            "setup": 6170000,
+            "certificate": 8000,
+            "fallback": 1885000,
+            "execution": 7000,
+            "requests": 4,
+            "total": 8122000
+          },
+          {
+            "setup": 6170000,
+            "certificate": 18000,
+            "fallback": 3684000,
+            "execution": 40000,
+            "requests": 12,
+            "total": 10517000
+          },
+          {
+            "setup": 6170000,
+            "certificate": 41000,
+            "fallback": 9122000,
+            "execution": 115000,
+            "requests": 32,
+            "total": 16034000
+          },
+          {
+            "setup": 6170000,
+            "certificate": 79000,
+            "fallback": 18608000,
+            "execution": 226000,
+            "requests": 64,
+            "total": 25814000
+          },
+          {
+            "setup": 6170000,
+            "certificate": 150000,
+            "fallback": 36669000,
+            "execution": 543000,
+            "requests": 128,
+            "total": 43531000
+          },
+          {
+            "setup": 6170000,
+            "certificate": 328000,
+            "fallback": 71980000,
+            "execution": 1164000,
+            "requests": 256,
+            "total": 79493000
+          },
+          {
+            "setup": 6170000,
+            "certificate": 658000,
+            "fallback": 143192000,
+            "execution": 2216000,
+            "requests": 512,
+            "total": 152205000
+          }
+        ],
+        "spectral": [
+          {
+            "setup": 66722000,
+            "certificate": 7000,
+            "fallback": 43000,
+            "execution": 9000,
+            "requests": 4,
+            "total": 66777000
+          },
+          {
+            "setup": 66722000,
+            "certificate": 13000,
+            "fallback": 77000,
+            "execution": 33000,
+            "requests": 12,
+            "total": 66837000
+          },
+          {
+            "setup": 66722000,
+            "certificate": 37000,
+            "fallback": 177000,
+            "execution": 80000,
+            "requests": 32,
+            "total": 66991000
+          },
+          {
+            "setup": 66722000,
+            "certificate": 61000,
+            "fallback": 329000,
+            "execution": 155000,
+            "requests": 64,
+            "total": 67243000
+          },
+          {
+            "setup": 66722000,
+            "certificate": 121000,
+            "fallback": 595000,
+            "execution": 335000,
+            "requests": 128,
+            "total": 67690000
+          },
+          {
+            "setup": 66722000,
+            "certificate": 223000,
+            "fallback": 1132000,
+            "execution": 678000,
+            "requests": 256,
+            "total": 68614000
+          },
+          {
+            "setup": 66722000,
+            "certificate": 454000,
+            "fallback": 2493000,
+            "execution": 1443000,
+            "requests": 512,
+            "total": 70517000
+          }
+        ],
+        "direct-sparse": [
+          {
+            "setup": 2985000,
+            "certificate": 0,
+            "fallback": 0,
+            "execution": 2695000,
+            "requests": 4,
+            "total": 5680000
+          },
+          {
+            "setup": 2985000,
+            "certificate": 0,
+            "fallback": 0,
+            "execution": 7443000,
+            "requests": 12,
+            "total": 11665000
+          },
+          {
+            "setup": 2985000,
+            "certificate": 0,
+            "fallback": 0,
+            "execution": 20809000,
+            "requests": 32,
+            "total": 24395000
+          },
+          {
+            "setup": 2985000,
+            "certificate": 0,
+            "fallback": 0,
+            "execution": 43655000,
+            "requests": 64,
+            "total": 47241000
+          },
+          {
+            "setup": 2985000,
+            "certificate": 0,
+            "fallback": 0,
+            "execution": 86073000,
+            "requests": 128,
+            "total": 90560000
+          },
+          {
+            "setup": 2985000,
+            "certificate": 0,
+            "fallback": 0,
+            "execution": 185981000,
+            "requests": 256,
+            "total": 190468000
+          },
+          {
+            "setup": 2985000,
+            "certificate": 0,
+            "fallback": 0,
+            "execution": 365260000,
+            "requests": 512,
+            "total": 368245000
+          }
+        ],
+        "direct-modal": [
+          {
+            "setup": 61826000,
+            "certificate": 0,
+            "fallback": 0,
+            "execution": 85000,
+            "requests": 4,
+            "total": 61914000
+          },
+          {
+            "setup": 61826000,
+            "certificate": 0,
+            "fallback": 0,
+            "execution": 175000,
+            "requests": 12,
+            "total": 62005000
+          },
+          {
+            "setup": 61826000,
+            "certificate": 0,
+            "fallback": 0,
+            "execution": 391000,
+            "requests": 32,
+            "total": 62226000
+          },
+          {
+            "setup": 61826000,
+            "certificate": 0,
+            "fallback": 0,
+            "execution": 726000,
+            "requests": 64,
+            "total": 62562000
+          },
+          {
+            "setup": 61826000,
+            "certificate": 0,
+            "fallback": 0,
+            "execution": 1412000,
+            "requests": 128,
+            "total": 63238000
+          },
+          {
+            "setup": 61826000,
+            "certificate": 0,
+            "fallback": 0,
+            "execution": 2864000,
+            "requests": 256,
+            "total": 64567000
+          },
+          {
+            "setup": 61826000,
+            "certificate": 0,
+            "fallback": 0,
+            "execution": 5603000,
+            "requests": 512,
+            "total": 67201000
+          }
+        ]
+      },
+      "raw_trials": {
+        "staged": [
+          [
+            {
+              "setup": 5143000,
+              "certificate": 6000,
+              "fallback": 1658000,
+              "execution": 6000,
+              "requests": 4,
+              "total": 6813000
+            },
+            {
+              "setup": 5143000,
+              "certificate": 15000,
+              "fallback": 3092000,
+              "execution": 33000,
+              "requests": 12,
+              "total": 8283000
+            },
+            {
+              "setup": 5143000,
+              "certificate": 35000,
+              "fallback": 8254000,
+              "execution": 107000,
+              "requests": 32,
+              "total": 13539000
+            },
+            {
+              "setup": 5143000,
+              "certificate": 60000,
+              "fallback": 15697000,
+              "execution": 207000,
+              "requests": 64,
+              "total": 21107000
+            },
+            {
+              "setup": 5143000,
+              "certificate": 98000,
+              "fallback": 28496000,
+              "execution": 401000,
+              "requests": 128,
+              "total": 34138000
+            },
+            {
+              "setup": 5143000,
+              "certificate": 252000,
+              "fallback": 58998000,
+              "execution": 972000,
+              "requests": 256,
+              "total": 65365000
+            },
+            {
+              "setup": 5143000,
+              "certificate": 481000,
+              "fallback": 115282000,
+              "execution": 1924000,
+              "requests": 512,
+              "total": 122830000
+            }
+          ],
+          [
+            {
+              "setup": 4405000,
+              "certificate": 8000,
+              "fallback": 1479000,
+              "execution": 6000,
+              "requests": 4,
+              "total": 5898000
+            },
+            {
+              "setup": 4405000,
+              "certificate": 21000,
+              "fallback": 3186000,
+              "execution": 52000,
+              "requests": 12,
+              "total": 7664000
+            },
+            {
+              "setup": 4405000,
+              "certificate": 47000,
+              "fallback": 8532000,
+              "execution": 123000,
+              "requests": 32,
+              "total": 13107000
+            },
+            {
+              "setup": 4405000,
+              "certificate": 82000,
+              "fallback": 16923000,
+              "execution": 226000,
+              "requests": 64,
+              "total": 21636000
+            },
+            {
+              "setup": 4405000,
+              "certificate": 150000,
+              "fallback": 32539000,
+              "execution": 543000,
+              "requests": 128,
+              "total": 37637000
+            },
+            {
+              "setup": 4405000,
+              "certificate": 353000,
+              "fallback": 69374000,
+              "execution": 1241000,
+              "requests": 256,
+              "total": 75373000
+            },
+            {
+              "setup": 4405000,
+              "certificate": 711000,
+              "fallback": 142313000,
+              "execution": 2402000,
+              "requests": 512,
+              "total": 149831000
+            }
+          ],
+          [
+            {
+              "setup": 9753000,
+              "certificate": 8000,
+              "fallback": 1950000,
+              "execution": 7000,
+              "requests": 4,
+              "total": 11718000
+            },
+            {
+              "setup": 9753000,
+              "certificate": 17000,
+              "fallback": 3684000,
+              "execution": 40000,
+              "requests": 12,
+              "total": 13494000
+            },
+            {
+              "setup": 9753000,
+              "certificate": 78000,
+              "fallback": 13673000,
+              "execution": 195000,
+              "requests": 32,
+              "total": 23699000
+            },
+            {
+              "setup": 9753000,
+              "certificate": 155000,
+              "fallback": 24967000,
+              "execution": 445000,
+              "requests": 64,
+              "total": 35320000
+            },
+            {
+              "setup": 9753000,
+              "certificate": 256000,
+              "fallback": 46471000,
+              "execution": 731000,
+              "requests": 128,
+              "total": 57211000
+            },
+            {
+              "setup": 9753000,
+              "certificate": 495000,
+              "fallback": 91919000,
+              "execution": 1546000,
+              "requests": 256,
+              "total": 103713000
+            },
+            {
+              "setup": 9753000,
+              "certificate": 1044000,
+              "fallback": 187132000,
+              "execution": 3266000,
+              "requests": 512,
+              "total": 201195000
+            }
+          ],
+          [
+            {
+              "setup": 6459000,
+              "certificate": 14000,
+              "fallback": 2168000,
+              "execution": 14000,
+              "requests": 4,
+              "total": 8655000
+            },
+            {
+              "setup": 6459000,
+              "certificate": 21000,
+              "fallback": 4225000,
+              "execution": 46000,
+              "requests": 12,
+              "total": 10751000
+            },
+            {
+              "setup": 6459000,
+              "certificate": 40000,
+              "fallback": 10092000,
+              "execution": 103000,
+              "requests": 32,
+              "total": 16694000
+            },
+            {
+              "setup": 6459000,
+              "certificate": 79000,
+              "fallback": 20266000,
+              "execution": 211000,
+              "requests": 64,
+              "total": 27015000
+            },
+            {
+              "setup": 6459000,
+              "certificate": 179000,
+              "fallback": 41278000,
+              "execution": 640000,
+              "requests": 128,
+              "total": 48556000
+            },
+            {
+              "setup": 6459000,
+              "certificate": 365000,
+              "fallback": 81104000,
+              "execution": 1331000,
+              "requests": 256,
+              "total": 89259000
+            },
+            {
+              "setup": 6459000,
+              "certificate": 936000,
+              "fallback": 180830000,
+              "execution": 3322000,
+              "requests": 512,
+              "total": 191547000
+            }
+          ],
+          [
+            {
+              "setup": 6170000,
+              "certificate": 8000,
+              "fallback": 1937000,
+              "execution": 7000,
+              "requests": 4,
+              "total": 8122000
+            },
+            {
+              "setup": 6170000,
+              "certificate": 18000,
+              "fallback": 3812000,
+              "execution": 40000,
+              "requests": 12,
+              "total": 10040000
+            },
+            {
+              "setup": 6170000,
+              "certificate": 43000,
+              "fallback": 9122000,
+              "execution": 115000,
+              "requests": 32,
+              "total": 15450000
+            },
+            {
+              "setup": 6170000,
+              "certificate": 83000,
+              "fallback": 18608000,
+              "execution": 246000,
+              "requests": 64,
+              "total": 25107000
+            },
+            {
+              "setup": 6170000,
+              "certificate": 182000,
+              "fallback": 36669000,
+              "execution": 510000,
+              "requests": 128,
+              "total": 43531000
+            },
+            {
+              "setup": 6170000,
+              "certificate": 328000,
+              "fallback": 71992000,
+              "execution": 1003000,
+              "requests": 256,
+              "total": 79493000
+            },
+            {
+              "setup": 6170000,
+              "certificate": 658000,
+              "fallback": 143192000,
+              "execution": 2185000,
+              "requests": 512,
+              "total": 152205000
+            }
+          ],
+          [
+            {
+              "setup": 9534000,
+              "certificate": 7000,
+              "fallback": 1864000,
+              "execution": 8000,
+              "requests": 4,
+              "total": 11413000
+            },
+            {
+              "setup": 9534000,
+              "certificate": 15000,
+              "fallback": 3667000,
+              "execution": 40000,
+              "requests": 12,
+              "total": 13256000
+            },
+            {
+              "setup": 9534000,
+              "certificate": 31000,
+              "fallback": 8861000,
+              "execution": 97000,
+              "requests": 32,
+              "total": 18523000
+            },
+            {
+              "setup": 9534000,
+              "certificate": 68000,
+              "fallback": 18522000,
+              "execution": 210000,
+              "requests": 64,
+              "total": 28334000
+            },
+            {
+              "setup": 9534000,
+              "certificate": 136000,
+              "fallback": 35303000,
+              "execution": 477000,
+              "requests": 128,
+              "total": 45450000
+            },
+            {
+              "setup": 9534000,
+              "certificate": 299000,
+              "fallback": 71980000,
+              "execution": 935000,
+              "requests": 256,
+              "total": 82748000
+            },
+            {
+              "setup": 9534000,
+              "certificate": 627000,
+              "fallback": 146684000,
+              "execution": 2216000,
+              "requests": 512,
+              "total": 159061000
+            }
+          ],
+          [
+            {
+              "setup": 5018000,
+              "certificate": 6000,
+              "fallback": 1885000,
+              "execution": 8000,
+              "requests": 4,
+              "total": 6917000
+            },
+            {
+              "setup": 5018000,
+              "certificate": 20000,
+              "fallback": 5408000,
+              "execution": 71000,
+              "requests": 12,
+              "total": 10517000
+            },
+            {
+              "setup": 5018000,
+              "certificate": 41000,
+              "fallback": 10818000,
+              "execution": 157000,
+              "requests": 32,
+              "total": 16034000
+            },
+            {
+              "setup": 5018000,
+              "certificate": 76000,
+              "fallback": 20396000,
+              "execution": 324000,
+              "requests": 64,
+              "total": 25814000
+            },
+            {
+              "setup": 5018000,
+              "certificate": 147000,
+              "fallback": 37293000,
+              "execution": 590000,
+              "requests": 128,
+              "total": 43048000
+            },
+            {
+              "setup": 5018000,
+              "certificate": 286000,
+              "fallback": 71045000,
+              "execution": 1164000,
+              "requests": 256,
+              "total": 77513000
+            },
+            {
+              "setup": 5018000,
+              "certificate": 557000,
+              "fallback": 136448000,
+              "execution": 2089000,
+              "requests": 512,
+              "total": 144112000
+            }
+          ]
+        ],
+        "spectral": [
+          [
+            {
+              "setup": 56673000,
+              "certificate": 20000,
+              "fallback": 61000,
+              "execution": 27000,
+              "requests": 4,
+              "total": 56781000
+            },
+            {
+              "setup": 56673000,
+              "certificate": 28000,
+              "fallback": 106000,
+              "execution": 54000,
+              "requests": 12,
+              "total": 56861000
+            },
+            {
+              "setup": 56673000,
+              "certificate": 48000,
+              "fallback": 214000,
+              "execution": 131000,
+              "requests": 32,
+              "total": 57066000
+            },
+            {
+              "setup": 56673000,
+              "certificate": 73000,
+              "fallback": 354000,
+              "execution": 202000,
+              "requests": 64,
+              "total": 57302000
+            },
+            {
+              "setup": 56673000,
+              "certificate": 159000,
+              "fallback": 849000,
+              "execution": 519000,
+              "requests": 128,
+              "total": 58200000
+            },
+            {
+              "setup": 56673000,
+              "certificate": 281000,
+              "fallback": 1422000,
+              "execution": 930000,
+              "requests": 256,
+              "total": 59306000
+            },
+            {
+              "setup": 56673000,
+              "certificate": 599000,
+              "fallback": 2930000,
+              "execution": 1983000,
+              "requests": 512,
+              "total": 62185000
+            }
+          ],
+          [
+            {
+              "setup": 51998000,
+              "certificate": 6000,
+              "fallback": 35000,
+              "execution": 9000,
+              "requests": 4,
+              "total": 52048000
+            },
+            {
+              "setup": 51998000,
+              "certificate": 12000,
+              "fallback": 64000,
+              "execution": 31000,
+              "requests": 12,
+              "total": 52105000
+            },
+            {
+              "setup": 51998000,
+              "certificate": 25000,
+              "fallback": 147000,
+              "execution": 70000,
+              "requests": 32,
+              "total": 52240000
+            },
+            {
+              "setup": 51998000,
+              "certificate": 44000,
+              "fallback": 271000,
+              "execution": 140000,
+              "requests": 64,
+              "total": 52453000
+            },
+            {
+              "setup": 51998000,
+              "certificate": 77000,
+              "fallback": 487000,
+              "execution": 285000,
+              "requests": 128,
+              "total": 52847000
+            },
+            {
+              "setup": 51998000,
+              "certificate": 159000,
+              "fallback": 937000,
+              "execution": 573000,
+              "requests": 256,
+              "total": 53667000
+            },
+            {
+              "setup": 51998000,
+              "certificate": 315000,
+              "fallback": 1842000,
+              "execution": 1130000,
+              "requests": 512,
+              "total": 55285000
+            }
+          ],
+          [
+            {
+              "setup": 73736000,
+              "certificate": 12000,
+              "fallback": 47000,
+              "execution": 12000,
+              "requests": 4,
+              "total": 73807000
+            },
+            {
+              "setup": 73736000,
+              "certificate": 23000,
+              "fallback": 131000,
+              "execution": 49000,
+              "requests": 12,
+              "total": 73939000
+            },
+            {
+              "setup": 73736000,
+              "certificate": 59000,
+              "fallback": 299000,
+              "execution": 184000,
+              "requests": 32,
+              "total": 74278000
+            },
+            {
+              "setup": 73736000,
+              "certificate": 101000,
+              "fallback": 613000,
+              "execution": 319000,
+              "requests": 64,
+              "total": 74769000
+            },
+            {
+              "setup": 73736000,
+              "certificate": 212000,
+              "fallback": 1045000,
+              "execution": 667000,
+              "requests": 128,
+              "total": 75660000
+            },
+            {
+              "setup": 73736000,
+              "certificate": 403000,
+              "fallback": 1969000,
+              "execution": 1214000,
+              "requests": 256,
+              "total": 77322000
+            },
+            {
+              "setup": 73736000,
+              "certificate": 652000,
+              "fallback": 3303000,
+              "execution": 2103000,
+              "requests": 512,
+              "total": 79794000
+            }
+          ],
+          [
+            {
+              "setup": 67703000,
+              "certificate": 5000,
+              "fallback": 37000,
+              "execution": 9000,
+              "requests": 4,
+              "total": 67754000
+            },
+            {
+              "setup": 67703000,
+              "certificate": 10000,
+              "fallback": 66000,
+              "execution": 28000,
+              "requests": 12,
+              "total": 67807000
+            },
+            {
+              "setup": 67703000,
+              "certificate": 26000,
+              "fallback": 153000,
+              "execution": 72000,
+              "requests": 32,
+              "total": 67954000
+            },
+            {
+              "setup": 67703000,
+              "certificate": 44000,
+              "fallback": 285000,
+              "execution": 140000,
+              "requests": 64,
+              "total": 68172000
+            },
+            {
+              "setup": 67703000,
+              "certificate": 89000,
+              "fallback": 509000,
+              "execution": 289000,
+              "requests": 128,
+              "total": 68590000
+            },
+            {
+              "setup": 67703000,
+              "certificate": 158000,
+              "fallback": 978000,
+              "execution": 581000,
+              "requests": 256,
+              "total": 69420000
+            },
+            {
+              "setup": 67703000,
+              "certificate": 500000,
+              "fallback": 2711000,
+              "execution": 1734000,
+              "requests": 512,
+              "total": 72648000
+            }
+          ],
+          [
+            {
+              "setup": 66722000,
+              "certificate": 5000,
+              "fallback": 42000,
+              "execution": 8000,
+              "requests": 4,
+              "total": 66777000
+            },
+            {
+              "setup": 66722000,
+              "certificate": 9000,
+              "fallback": 74000,
+              "execution": 32000,
+              "requests": 12,
+              "total": 66837000
+            },
+            {
+              "setup": 66722000,
+              "certificate": 25000,
+              "fallback": 168000,
+              "execution": 76000,
+              "requests": 32,
+              "total": 66991000
+            },
+            {
+              "setup": 66722000,
+              "certificate": 57000,
+              "fallback": 313000,
+              "execution": 151000,
+              "requests": 64,
+              "total": 67243000
+            },
+            {
+              "setup": 66722000,
+              "certificate": 101000,
+              "fallback": 554000,
+              "execution": 313000,
+              "requests": 128,
+              "total": 67690000
+            },
+            {
+              "setup": 66722000,
+              "certificate": 189000,
+              "fallback": 1070000,
+              "execution": 633000,
+              "requests": 256,
+              "total": 68614000
+            },
+            {
+              "setup": 66722000,
+              "certificate": 388000,
+              "fallback": 2122000,
+              "execution": 1274000,
+              "requests": 512,
+              "total": 70506000
+            }
+          ],
+          [
+            {
+              "setup": 71479000,
+              "certificate": 10000,
+              "fallback": 61000,
+              "execution": 10000,
+              "requests": 4,
+              "total": 71560000
+            },
+            {
+              "setup": 71479000,
+              "certificate": 19000,
+              "fallback": 99000,
+              "execution": 37000,
+              "requests": 12,
+              "total": 71634000
+            },
+            {
+              "setup": 71479000,
+              "certificate": 37000,
+              "fallback": 201000,
+              "execution": 85000,
+              "requests": 32,
+              "total": 71802000
+            },
+            {
+              "setup": 71479000,
+              "certificate": 61000,
+              "fallback": 361000,
+              "execution": 162000,
+              "requests": 64,
+              "total": 72063000
+            },
+            {
+              "setup": 71479000,
+              "certificate": 123000,
+              "fallback": 707000,
+              "execution": 352000,
+              "requests": 128,
+              "total": 72661000
+            },
+            {
+              "setup": 71479000,
+              "certificate": 223000,
+              "fallback": 1259000,
+              "execution": 684000,
+              "requests": 256,
+              "total": 73645000
+            },
+            {
+              "setup": 71479000,
+              "certificate": 454000,
+              "fallback": 2493000,
+              "execution": 1443000,
+              "requests": 512,
+              "total": 75869000
+            }
+          ],
+          [
+            {
+              "setup": 66488000,
+              "certificate": 7000,
+              "fallback": 43000,
+              "execution": 9000,
+              "requests": 4,
+              "total": 66547000
+            },
+            {
+              "setup": 66488000,
+              "certificate": 13000,
+              "fallback": 77000,
+              "execution": 33000,
+              "requests": 12,
+              "total": 66611000
+            },
+            {
+              "setup": 66488000,
+              "certificate": 37000,
+              "fallback": 177000,
+              "execution": 80000,
+              "requests": 32,
+              "total": 66782000
+            },
+            {
+              "setup": 66488000,
+              "certificate": 74000,
+              "fallback": 329000,
+              "execution": 155000,
+              "requests": 64,
+              "total": 67046000
+            },
+            {
+              "setup": 66488000,
+              "certificate": 121000,
+              "fallback": 595000,
+              "execution": 335000,
+              "requests": 128,
+              "total": 67539000
+            },
+            {
+              "setup": 66488000,
+              "certificate": 229000,
+              "fallback": 1132000,
+              "execution": 678000,
+              "requests": 256,
+              "total": 68527000
+            },
+            {
+              "setup": 66488000,
+              "certificate": 423000,
+              "fallback": 2232000,
+              "execution": 1374000,
+              "requests": 512,
+              "total": 70517000
+            }
+          ]
+        ],
+        "direct-sparse": [
+          [
+            {
+              "setup": 4077000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 3346000,
+              "requests": 4,
+              "total": 7423000
+            },
+            {
+              "setup": 4077000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 8788000,
+              "requests": 12,
+              "total": 12865000
+            },
+            {
+              "setup": 4077000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 19051000,
+              "requests": 32,
+              "total": 23128000
+            },
+            {
+              "setup": 4077000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 35563000,
+              "requests": 64,
+              "total": 39640000
+            },
+            {
+              "setup": 4077000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 68273000,
+              "requests": 128,
+              "total": 72350000
+            },
+            {
+              "setup": 4077000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 133087000,
+              "requests": 256,
+              "total": 137164000
+            },
+            {
+              "setup": 4077000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 262312000,
+              "requests": 512,
+              "total": 266389000
+            }
+          ],
+          [
+            {
+              "setup": 1750000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 2017000,
+              "requests": 4,
+              "total": 3767000
+            },
+            {
+              "setup": 1750000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 6060000,
+              "requests": 12,
+              "total": 7810000
+            },
+            {
+              "setup": 1750000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 16224000,
+              "requests": 32,
+              "total": 17974000
+            },
+            {
+              "setup": 1750000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 35740000,
+              "requests": 64,
+              "total": 37490000
+            },
+            {
+              "setup": 1750000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 68846000,
+              "requests": 128,
+              "total": 70596000
+            },
+            {
+              "setup": 1750000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 135666000,
+              "requests": 256,
+              "total": 137416000
+            },
+            {
+              "setup": 1750000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 272174000,
+              "requests": 512,
+              "total": 273924000
+            }
+          ],
+          [
+            {
+              "setup": 2077000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 2355000,
+              "requests": 4,
+              "total": 4432000
+            },
+            {
+              "setup": 2077000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 6602000,
+              "requests": 12,
+              "total": 8679000
+            },
+            {
+              "setup": 2077000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 19194000,
+              "requests": 32,
+              "total": 21271000
+            },
+            {
+              "setup": 2077000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 38643000,
+              "requests": 64,
+              "total": 40720000
+            },
+            {
+              "setup": 2077000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 75403000,
+              "requests": 128,
+              "total": 77480000
+            },
+            {
+              "setup": 2077000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 159986000,
+              "requests": 256,
+              "total": 162063000
+            },
+            {
+              "setup": 2077000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 352880000,
+              "requests": 512,
+              "total": 354957000
+            }
+          ],
+          [
+            {
+              "setup": 4487000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 2373000,
+              "requests": 4,
+              "total": 6860000
+            },
+            {
+              "setup": 4487000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 7278000,
+              "requests": 12,
+              "total": 11765000
+            },
+            {
+              "setup": 4487000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 21697000,
+              "requests": 32,
+              "total": 26184000
+            },
+            {
+              "setup": 4487000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 43694000,
+              "requests": 64,
+              "total": 48181000
+            },
+            {
+              "setup": 4487000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 86073000,
+              "requests": 128,
+              "total": 90560000
+            },
+            {
+              "setup": 4487000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 185981000,
+              "requests": 256,
+              "total": 190468000
+            },
+            {
+              "setup": 4487000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 373046000,
+              "requests": 512,
+              "total": 377533000
+            }
+          ],
+          [
+            {
+              "setup": 3586000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 2717000,
+              "requests": 4,
+              "total": 6303000
+            },
+            {
+              "setup": 3586000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 7443000,
+              "requests": 12,
+              "total": 11029000
+            },
+            {
+              "setup": 3586000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 20809000,
+              "requests": 32,
+              "total": 24395000
+            },
+            {
+              "setup": 3586000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 43655000,
+              "requests": 64,
+              "total": 47241000
+            },
+            {
+              "setup": 3586000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 94908000,
+              "requests": 128,
+              "total": 98494000
+            },
+            {
+              "setup": 3586000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 208673000,
+              "requests": 256,
+              "total": 212259000
+            },
+            {
+              "setup": 3586000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 415170000,
+              "requests": 512,
+              "total": 418756000
+            }
+          ],
+          [
+            {
+              "setup": 2985000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 2695000,
+              "requests": 4,
+              "total": 5680000
+            },
+            {
+              "setup": 2985000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 9541000,
+              "requests": 12,
+              "total": 12526000
+            },
+            {
+              "setup": 2985000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 22670000,
+              "requests": 32,
+              "total": 25655000
+            },
+            {
+              "setup": 2985000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 47424000,
+              "requests": 64,
+              "total": 50409000
+            },
+            {
+              "setup": 2985000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 101346000,
+              "requests": 128,
+              "total": 104331000
+            },
+            {
+              "setup": 2985000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 188519000,
+              "requests": 256,
+              "total": 191504000
+            },
+            {
+              "setup": 2985000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 365260000,
+              "requests": 512,
+              "total": 368245000
+            }
+          ],
+          [
+            {
+              "setup": 2292000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 3187000,
+              "requests": 4,
+              "total": 5479000
+            },
+            {
+              "setup": 2292000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 9373000,
+              "requests": 12,
+              "total": 11665000
+            },
+            {
+              "setup": 2292000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 27620000,
+              "requests": 32,
+              "total": 29912000
+            },
+            {
+              "setup": 2292000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 52105000,
+              "requests": 64,
+              "total": 54397000
+            },
+            {
+              "setup": 2292000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 104634000,
+              "requests": 128,
+              "total": 106926000
+            },
+            {
+              "setup": 2292000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 201772000,
+              "requests": 256,
+              "total": 204064000
+            },
+            {
+              "setup": 2292000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 374048000,
+              "requests": 512,
+              "total": 376340000
+            }
+          ]
+        ],
+        "direct-modal": [
+          [
+            {
+              "setup": 50213000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 69000,
+              "requests": 4,
+              "total": 50282000
+            },
+            {
+              "setup": 50213000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 145000,
+              "requests": 12,
+              "total": 50358000
+            },
+            {
+              "setup": 50213000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 326000,
+              "requests": 32,
+              "total": 50539000
+            },
+            {
+              "setup": 50213000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 614000,
+              "requests": 64,
+              "total": 50827000
+            },
+            {
+              "setup": 50213000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 1238000,
+              "requests": 128,
+              "total": 51451000
+            },
+            {
+              "setup": 50213000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 2372000,
+              "requests": 256,
+              "total": 52585000
+            },
+            {
+              "setup": 50213000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 4712000,
+              "requests": 512,
+              "total": 54925000
+            }
+          ],
+          [
+            {
+              "setup": 48917000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 67000,
+              "requests": 4,
+              "total": 48984000
+            },
+            {
+              "setup": 48917000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 142000,
+              "requests": 12,
+              "total": 49059000
+            },
+            {
+              "setup": 48917000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 317000,
+              "requests": 32,
+              "total": 49234000
+            },
+            {
+              "setup": 48917000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 601000,
+              "requests": 64,
+              "total": 49518000
+            },
+            {
+              "setup": 48917000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 1154000,
+              "requests": 128,
+              "total": 50071000
+            },
+            {
+              "setup": 48917000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 2269000,
+              "requests": 256,
+              "total": 51186000
+            },
+            {
+              "setup": 48917000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 4477000,
+              "requests": 512,
+              "total": 53394000
+            }
+          ],
+          [
+            {
+              "setup": 65777000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 93000,
+              "requests": 4,
+              "total": 65870000
+            },
+            {
+              "setup": 65777000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 175000,
+              "requests": 12,
+              "total": 65952000
+            },
+            {
+              "setup": 65777000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 658000,
+              "requests": 32,
+              "total": 66435000
+            },
+            {
+              "setup": 65777000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 1136000,
+              "requests": 64,
+              "total": 66913000
+            },
+            {
+              "setup": 65777000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 2699000,
+              "requests": 128,
+              "total": 68476000
+            },
+            {
+              "setup": 65777000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 4292000,
+              "requests": 256,
+              "total": 70069000
+            },
+            {
+              "setup": 65777000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 7949000,
+              "requests": 512,
+              "total": 73726000
+            }
+          ],
+          [
+            {
+              "setup": 68138000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 201000,
+              "requests": 4,
+              "total": 68339000
+            },
+            {
+              "setup": 68138000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 357000,
+              "requests": 12,
+              "total": 68495000
+            },
+            {
+              "setup": 68138000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 559000,
+              "requests": 32,
+              "total": 68697000
+            },
+            {
+              "setup": 68138000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 1089000,
+              "requests": 64,
+              "total": 69227000
+            },
+            {
+              "setup": 68138000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 2004000,
+              "requests": 128,
+              "total": 70142000
+            },
+            {
+              "setup": 68138000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 4217000,
+              "requests": 256,
+              "total": 72355000
+            },
+            {
+              "setup": 68138000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 7626000,
+              "requests": 512,
+              "total": 75764000
+            }
+          ],
+          [
+            {
+              "setup": 78020000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 75000,
+              "requests": 4,
+              "total": 78095000
+            },
+            {
+              "setup": 78020000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 166000,
+              "requests": 12,
+              "total": 78186000
+            },
+            {
+              "setup": 78020000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 376000,
+              "requests": 32,
+              "total": 78396000
+            },
+            {
+              "setup": 78020000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 717000,
+              "requests": 64,
+              "total": 78737000
+            },
+            {
+              "setup": 78020000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 1596000,
+              "requests": 128,
+              "total": 79616000
+            },
+            {
+              "setup": 78020000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 3008000,
+              "requests": 256,
+              "total": 81028000
+            },
+            {
+              "setup": 78020000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 7203000,
+              "requests": 512,
+              "total": 85223000
+            }
+          ],
+          [
+            {
+              "setup": 61177000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 85000,
+              "requests": 4,
+              "total": 61262000
+            },
+            {
+              "setup": 61177000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 177000,
+              "requests": 12,
+              "total": 61354000
+            },
+            {
+              "setup": 61177000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 391000,
+              "requests": 32,
+              "total": 61568000
+            },
+            {
+              "setup": 61177000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 726000,
+              "requests": 64,
+              "total": 61903000
+            },
+            {
+              "setup": 61177000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 1391000,
+              "requests": 128,
+              "total": 62568000
+            },
+            {
+              "setup": 61177000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 2864000,
+              "requests": 256,
+              "total": 64041000
+            },
+            {
+              "setup": 61177000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 5603000,
+              "requests": 512,
+              "total": 66780000
+            }
+          ],
+          [
+            {
+              "setup": 61826000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 88000,
+              "requests": 4,
+              "total": 61914000
+            },
+            {
+              "setup": 61826000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 179000,
+              "requests": 12,
+              "total": 62005000
+            },
+            {
+              "setup": 61826000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 400000,
+              "requests": 32,
+              "total": 62226000
+            },
+            {
+              "setup": 61826000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 736000,
+              "requests": 64,
+              "total": 62562000
+            },
+            {
+              "setup": 61826000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 1412000,
+              "requests": 128,
+              "total": 63238000
+            },
+            {
+              "setup": 61826000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 2741000,
+              "requests": 256,
+              "total": 64567000
+            },
+            {
+              "setup": 61826000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 5375000,
+              "requests": 512,
+              "total": 67201000
+            }
+          ]
+        ]
+      },
+      "proof": {
+        "staged": {
+          "released": 302,
+          "max_error": 0.006553053838796974,
+          "violations": 0
+        },
+        "spectral": {
+          "released": 309,
+          "max_error": 0.009000826815907286,
+          "violations": 0
+        },
+        "direct-sparse": {
+          "released": 0,
+          "max_error": 9.185645398581024e-15,
+          "violations": 0
+        },
+        "direct-modal": {
+          "released": 0,
+          "max_error": 1.6396847006772236e-14,
+          "violations": 0
+        }
+      },
+      "shared_independent_audit_cpu_ns": 1321252000,
+      "independent_comparison_cpu_ns_by_arm": {
+        "staged": 20076000,
+        "spectral": 7606000,
+        "direct-sparse": 6708000,
+        "direct-modal": 6322000
+      },
+      "prefix_comparison": [
+        {
+          "requests": 4,
+          "fastest_alternative": "direct-sparse",
+          "staged_vs_fastest_ns": 2442000
+        },
+        {
+          "requests": 12,
+          "fastest_alternative": "direct-sparse",
+          "staged_vs_fastest_ns": -1148000
+        },
+        {
+          "requests": 32,
+          "fastest_alternative": "direct-sparse",
+          "staged_vs_fastest_ns": -8361000
+        },
+        {
+          "requests": 64,
+          "fastest_alternative": "direct-sparse",
+          "staged_vs_fastest_ns": -21427000
+        },
+        {
+          "requests": 128,
+          "fastest_alternative": "direct-modal",
+          "staged_vs_fastest_ns": -19707000
+        },
+        {
+          "requests": 256,
+          "fastest_alternative": "direct-modal",
+          "staged_vs_fastest_ns": 14926000
+        },
+        {
+          "requests": 512,
+          "fastest_alternative": "direct-modal",
+          "staged_vs_fastest_ns": 85004000
+        }
+      ],
+      "sustained_break_even_requests": null,
+      "example": {
+        "request": 4,
+        "scope": [
+          11,
+          305,
+          309,
+          320,
+          323
+        ],
+        "discount": 0.999973763667502,
+        "tolerance": 0.001,
+        "error": 4.45054163894941e-07
+      }
+    },
+    "24": {
+      "median_cpu_ns": {
+        "staged": [
+          {
+            "setup": 9493000,
+            "certificate": 9000,
+            "fallback": 3571000,
+            "execution": 9000,
+            "requests": 4,
+            "total": 13464000
+          },
+          {
+            "setup": 9493000,
+            "certificate": 21000,
+            "fallback": 6096000,
+            "execution": 53000,
+            "requests": 12,
+            "total": 15665000
+          },
+          {
+            "setup": 9493000,
+            "certificate": 49000,
+            "fallback": 14410000,
+            "execution": 140000,
+            "requests": 32,
+            "total": 24084000
+          },
+          {
+            "setup": 9493000,
+            "certificate": 86000,
+            "fallback": 32474000,
+            "execution": 230000,
+            "requests": 64,
+            "total": 42272000
+          },
+          {
+            "setup": 9493000,
+            "certificate": 177000,
+            "fallback": 72926000,
+            "execution": 467000,
+            "requests": 128,
+            "total": 83079000
+          },
+          {
+            "setup": 9493000,
+            "certificate": 349000,
+            "fallback": 145148000,
+            "execution": 1001000,
+            "requests": 256,
+            "total": 155965000
+          },
+          {
+            "setup": 9493000,
+            "certificate": 678000,
+            "fallback": 305730000,
+            "execution": 1874000,
+            "requests": 512,
+            "total": 317748000
+          }
+        ],
+        "spectral": [
+          {
+            "setup": 263038000,
+            "certificate": 8000,
+            "fallback": 46000,
+            "execution": 15000,
+            "requests": 4,
+            "total": 263131000
+          },
+          {
+            "setup": 263038000,
+            "certificate": 15000,
+            "fallback": 78000,
+            "execution": 38000,
+            "requests": 12,
+            "total": 263314000
+          },
+          {
+            "setup": 263038000,
+            "certificate": 33000,
+            "fallback": 187000,
+            "execution": 117000,
+            "requests": 32,
+            "total": 263495000
+          },
+          {
+            "setup": 263038000,
+            "certificate": 57000,
+            "fallback": 430000,
+            "execution": 194000,
+            "requests": 64,
+            "total": 263848000
+          },
+          {
+            "setup": 263038000,
+            "certificate": 116000,
+            "fallback": 920000,
+            "execution": 326000,
+            "requests": 128,
+            "total": 264524000
+          },
+          {
+            "setup": 263038000,
+            "certificate": 203000,
+            "fallback": 1776000,
+            "execution": 628000,
+            "requests": 256,
+            "total": 265719000
+          },
+          {
+            "setup": 263038000,
+            "certificate": 421000,
+            "fallback": 3883000,
+            "execution": 1296000,
+            "requests": 512,
+            "total": 268267000
+          }
+        ],
+        "direct-sparse": [
+          {
+            "setup": 3074000,
+            "certificate": 0,
+            "fallback": 0,
+            "execution": 4600000,
+            "requests": 4,
+            "total": 7786000
+          },
+          {
+            "setup": 3074000,
+            "certificate": 0,
+            "fallback": 0,
+            "execution": 14513000,
+            "requests": 12,
+            "total": 17657000
+          },
+          {
+            "setup": 3074000,
+            "certificate": 0,
+            "fallback": 0,
+            "execution": 39130000,
+            "requests": 32,
+            "total": 42602000
+          },
+          {
+            "setup": 3074000,
+            "certificate": 0,
+            "fallback": 0,
+            "execution": 78171000,
+            "requests": 64,
+            "total": 81989000
+          },
+          {
+            "setup": 3074000,
+            "certificate": 0,
+            "fallback": 0,
+            "execution": 155543000,
+            "requests": 128,
+            "total": 159361000
+          },
+          {
+            "setup": 3074000,
+            "certificate": 0,
+            "fallback": 0,
+            "execution": 304933000,
+            "requests": 256,
+            "total": 308751000
+          },
+          {
+            "setup": 3074000,
+            "certificate": 0,
+            "fallback": 0,
+            "execution": 644561000,
+            "requests": 512,
+            "total": 647184000
+          }
+        ],
+        "direct-modal": [
+          {
+            "setup": 250255000,
+            "certificate": 0,
+            "fallback": 0,
+            "execution": 134000,
+            "requests": 4,
+            "total": 250349000
+          },
+          {
+            "setup": 250255000,
+            "certificate": 0,
+            "fallback": 0,
+            "execution": 273000,
+            "requests": 12,
+            "total": 250465000
+          },
+          {
+            "setup": 250255000,
+            "certificate": 0,
+            "fallback": 0,
+            "execution": 603000,
+            "requests": 32,
+            "total": 250779000
+          },
+          {
+            "setup": 250255000,
+            "certificate": 0,
+            "fallback": 0,
+            "execution": 1135000,
+            "requests": 64,
+            "total": 251261000
+          },
+          {
+            "setup": 250255000,
+            "certificate": 0,
+            "fallback": 0,
+            "execution": 2068000,
+            "requests": 128,
+            "total": 252197000
+          },
+          {
+            "setup": 250255000,
+            "certificate": 0,
+            "fallback": 0,
+            "execution": 3857000,
+            "requests": 256,
+            "total": 254035000
+          },
+          {
+            "setup": 250255000,
+            "certificate": 0,
+            "fallback": 0,
+            "execution": 8084000,
+            "requests": 512,
+            "total": 258667000
+          }
+        ]
+      },
+      "raw_trials": {
+        "staged": [
+          [
+            {
+              "setup": 8753000,
+              "certificate": 7000,
+              "fallback": 3247000,
+              "execution": 7000,
+              "requests": 4,
+              "total": 12014000
+            },
+            {
+              "setup": 8753000,
+              "certificate": 11000,
+              "fallback": 5218000,
+              "execution": 34000,
+              "requests": 12,
+              "total": 14016000
+            },
+            {
+              "setup": 8753000,
+              "certificate": 52000,
+              "fallback": 13354000,
+              "execution": 213000,
+              "requests": 32,
+              "total": 22372000
+            },
+            {
+              "setup": 8753000,
+              "certificate": 92000,
+              "fallback": 31045000,
+              "execution": 317000,
+              "requests": 64,
+              "total": 40207000
+            },
+            {
+              "setup": 8753000,
+              "certificate": 177000,
+              "fallback": 69345000,
+              "execution": 557000,
+              "requests": 128,
+              "total": 78832000
+            },
+            {
+              "setup": 8753000,
+              "certificate": 394000,
+              "fallback": 138070000,
+              "execution": 1218000,
+              "requests": 256,
+              "total": 148435000
+            },
+            {
+              "setup": 8753000,
+              "certificate": 740000,
+              "fallback": 287356000,
+              "execution": 2219000,
+              "requests": 512,
+              "total": 299068000
+            }
+          ],
+          [
+            {
+              "setup": 9057000,
+              "certificate": 6000,
+              "fallback": 3123000,
+              "execution": 6000,
+              "requests": 4,
+              "total": 12192000
+            },
+            {
+              "setup": 9057000,
+              "certificate": 12000,
+              "fallback": 5124000,
+              "execution": 36000,
+              "requests": 12,
+              "total": 14229000
+            },
+            {
+              "setup": 9057000,
+              "certificate": 32000,
+              "fallback": 12184000,
+              "execution": 98000,
+              "requests": 32,
+              "total": 21371000
+            },
+            {
+              "setup": 9057000,
+              "certificate": 68000,
+              "fallback": 28473000,
+              "execution": 205000,
+              "requests": 64,
+              "total": 37803000
+            },
+            {
+              "setup": 9057000,
+              "certificate": 136000,
+              "fallback": 63433000,
+              "execution": 387000,
+              "requests": 128,
+              "total": 73013000
+            },
+            {
+              "setup": 9057000,
+              "certificate": 269000,
+              "fallback": 128085000,
+              "execution": 819000,
+              "requests": 256,
+              "total": 138230000
+            },
+            {
+              "setup": 9057000,
+              "certificate": 562000,
+              "fallback": 275471000,
+              "execution": 1696000,
+              "requests": 512,
+              "total": 286786000
+            }
+          ],
+          [
+            {
+              "setup": 11381000,
+              "certificate": 9000,
+              "fallback": 3571000,
+              "execution": 10000,
+              "requests": 4,
+              "total": 14971000
+            },
+            {
+              "setup": 11381000,
+              "certificate": 21000,
+              "fallback": 5772000,
+              "execution": 41000,
+              "requests": 12,
+              "total": 17215000
+            },
+            {
+              "setup": 11381000,
+              "certificate": 50000,
+              "fallback": 14703000,
+              "execution": 115000,
+              "requests": 32,
+              "total": 26249000
+            },
+            {
+              "setup": 11381000,
+              "certificate": 107000,
+              "fallback": 33943000,
+              "execution": 207000,
+              "requests": 64,
+              "total": 45638000
+            },
+            {
+              "setup": 11381000,
+              "certificate": 188000,
+              "fallback": 75573000,
+              "execution": 461000,
+              "requests": 128,
+              "total": 87603000
+            },
+            {
+              "setup": 11381000,
+              "certificate": 337000,
+              "fallback": 149975000,
+              "execution": 1001000,
+              "requests": 256,
+              "total": 162694000
+            },
+            {
+              "setup": 11381000,
+              "certificate": 677000,
+              "fallback": 311389000,
+              "execution": 1809000,
+              "requests": 512,
+              "total": 325256000
+            }
+          ],
+          [
+            {
+              "setup": 9493000,
+              "certificate": 9000,
+              "fallback": 3309000,
+              "execution": 7000,
+              "requests": 4,
+              "total": 12818000
+            },
+            {
+              "setup": 9493000,
+              "certificate": 17000,
+              "fallback": 6096000,
+              "execution": 59000,
+              "requests": 12,
+              "total": 15665000
+            },
+            {
+              "setup": 9493000,
+              "certificate": 41000,
+              "fallback": 14410000,
+              "execution": 140000,
+              "requests": 32,
+              "total": 24084000
+            },
+            {
+              "setup": 9493000,
+              "certificate": 75000,
+              "fallback": 32474000,
+              "execution": 230000,
+              "requests": 64,
+              "total": 42272000
+            },
+            {
+              "setup": 9493000,
+              "certificate": 163000,
+              "fallback": 72926000,
+              "execution": 497000,
+              "requests": 128,
+              "total": 83079000
+            },
+            {
+              "setup": 9493000,
+              "certificate": 330000,
+              "fallback": 145148000,
+              "execution": 994000,
+              "requests": 256,
+              "total": 155965000
+            },
+            {
+              "setup": 9493000,
+              "certificate": 651000,
+              "fallback": 305730000,
+              "execution": 1874000,
+              "requests": 512,
+              "total": 317748000
+            }
+          ],
+          [
+            {
+              "setup": 9053000,
+              "certificate": 13000,
+              "fallback": 4373000,
+              "execution": 25000,
+              "requests": 4,
+              "total": 13464000
+            },
+            {
+              "setup": 9053000,
+              "certificate": 21000,
+              "fallback": 6362000,
+              "execution": 53000,
+              "requests": 12,
+              "total": 15489000
+            },
+            {
+              "setup": 9053000,
+              "certificate": 40000,
+              "fallback": 13306000,
+              "execution": 129000,
+              "requests": 32,
+              "total": 22528000
+            },
+            {
+              "setup": 9053000,
+              "certificate": 83000,
+              "fallback": 32126000,
+              "execution": 222000,
+              "requests": 64,
+              "total": 41484000
+            },
+            {
+              "setup": 9053000,
+              "certificate": 204000,
+              "fallback": 70305000,
+              "execution": 467000,
+              "requests": 128,
+              "total": 80029000
+            },
+            {
+              "setup": 9053000,
+              "certificate": 349000,
+              "fallback": 135806000,
+              "execution": 952000,
+              "requests": 256,
+              "total": 146160000
+            },
+            {
+              "setup": 9053000,
+              "certificate": 678000,
+              "fallback": 282973000,
+              "execution": 1872000,
+              "requests": 512,
+              "total": 294576000
+            }
+          ],
+          [
+            {
+              "setup": 12544000,
+              "certificate": 7000,
+              "fallback": 3803000,
+              "execution": 9000,
+              "requests": 4,
+              "total": 16363000
+            },
+            {
+              "setup": 12544000,
+              "certificate": 27000,
+              "fallback": 7380000,
+              "execution": 54000,
+              "requests": 12,
+              "total": 20005000
+            },
+            {
+              "setup": 12544000,
+              "certificate": 49000,
+              "fallback": 16151000,
+              "execution": 142000,
+              "requests": 32,
+              "total": 28886000
+            },
+            {
+              "setup": 12544000,
+              "certificate": 86000,
+              "fallback": 36673000,
+              "execution": 239000,
+              "requests": 64,
+              "total": 49542000
+            },
+            {
+              "setup": 12544000,
+              "certificate": 169000,
+              "fallback": 79685000,
+              "execution": 463000,
+              "requests": 128,
+              "total": 92861000
+            },
+            {
+              "setup": 12544000,
+              "certificate": 400000,
+              "fallback": 160730000,
+              "execution": 1053000,
+              "requests": 256,
+              "total": 174727000
+            },
+            {
+              "setup": 12544000,
+              "certificate": 759000,
+              "fallback": 328624000,
+              "execution": 2075000,
+              "requests": 512,
+              "total": 344002000
+            }
+          ],
+          [
+            {
+              "setup": 12522000,
+              "certificate": 11000,
+              "fallback": 4696000,
+              "execution": 11000,
+              "requests": 4,
+              "total": 17240000
+            },
+            {
+              "setup": 12522000,
+              "certificate": 34000,
+              "fallback": 8669000,
+              "execution": 61000,
+              "requests": 12,
+              "total": 21286000
+            },
+            {
+              "setup": 12522000,
+              "certificate": 66000,
+              "fallback": 18347000,
+              "execution": 168000,
+              "requests": 32,
+              "total": 31103000
+            },
+            {
+              "setup": 12522000,
+              "certificate": 142000,
+              "fallback": 43127000,
+              "execution": 306000,
+              "requests": 64,
+              "total": 56097000
+            },
+            {
+              "setup": 12522000,
+              "certificate": 271000,
+              "fallback": 92815000,
+              "execution": 694000,
+              "requests": 128,
+              "total": 106302000
+            },
+            {
+              "setup": 12522000,
+              "certificate": 527000,
+              "fallback": 183443000,
+              "execution": 1380000,
+              "requests": 256,
+              "total": 197872000
+            },
+            {
+              "setup": 12522000,
+              "certificate": 956000,
+              "fallback": 374369000,
+              "execution": 2689000,
+              "requests": 512,
+              "total": 390536000
+            }
+          ]
+        ],
+        "spectral": [
+          [
+            {
+              "setup": 240862000,
+              "certificate": 6000,
+              "fallback": 33000,
+              "execution": 11000,
+              "requests": 4,
+              "total": 240912000
+            },
+            {
+              "setup": 240862000,
+              "certificate": 13000,
+              "fallback": 61000,
+              "execution": 32000,
+              "requests": 12,
+              "total": 240968000
+            },
+            {
+              "setup": 240862000,
+              "certificate": 24000,
+              "fallback": 148000,
+              "execution": 78000,
+              "requests": 32,
+              "total": 241112000
+            },
+            {
+              "setup": 240862000,
+              "certificate": 49000,
+              "fallback": 342000,
+              "execution": 136000,
+              "requests": 64,
+              "total": 241389000
+            },
+            {
+              "setup": 240862000,
+              "certificate": 95000,
+              "fallback": 754000,
+              "execution": 247000,
+              "requests": 128,
+              "total": 241958000
+            },
+            {
+              "setup": 240862000,
+              "certificate": 176000,
+              "fallback": 1460000,
+              "execution": 504000,
+              "requests": 256,
+              "total": 243002000
+            },
+            {
+              "setup": 240862000,
+              "certificate": 368000,
+              "fallback": 3123000,
+              "execution": 1041000,
+              "requests": 512,
+              "total": 245394000
+            }
+          ],
+          [
+            {
+              "setup": 257434000,
+              "certificate": 7000,
+              "fallback": 38000,
+              "execution": 15000,
+              "requests": 4,
+              "total": 257494000
+            },
+            {
+              "setup": 257434000,
+              "certificate": 13000,
+              "fallback": 67000,
+              "execution": 37000,
+              "requests": 12,
+              "total": 257551000
+            },
+            {
+              "setup": 257434000,
+              "certificate": 26000,
+              "fallback": 163000,
+              "execution": 90000,
+              "requests": 32,
+              "total": 257713000
+            },
+            {
+              "setup": 257434000,
+              "certificate": 47000,
+              "fallback": 385000,
+              "execution": 154000,
+              "requests": 64,
+              "total": 258020000
+            },
+            {
+              "setup": 257434000,
+              "certificate": 100000,
+              "fallback": 842000,
+              "execution": 280000,
+              "requests": 128,
+              "total": 258656000
+            },
+            {
+              "setup": 257434000,
+              "certificate": 193000,
+              "fallback": 1652000,
+              "execution": 582000,
+              "requests": 256,
+              "total": 259861000
+            },
+            {
+              "setup": 257434000,
+              "certificate": 421000,
+              "fallback": 3570000,
+              "execution": 1143000,
+              "requests": 512,
+              "total": 262568000
+            }
+          ],
+          [
+            {
+              "setup": 256547000,
+              "certificate": 9000,
+              "fallback": 36000,
+              "execution": 13000,
+              "requests": 4,
+              "total": 256605000
+            },
+            {
+              "setup": 256547000,
+              "certificate": 17000,
+              "fallback": 64000,
+              "execution": 38000,
+              "requests": 12,
+              "total": 256666000
+            },
+            {
+              "setup": 256547000,
+              "certificate": 33000,
+              "fallback": 176000,
+              "execution": 95000,
+              "requests": 32,
+              "total": 256851000
+            },
+            {
+              "setup": 256547000,
+              "certificate": 56000,
+              "fallback": 403000,
+              "execution": 164000,
+              "requests": 64,
+              "total": 257170000
+            },
+            {
+              "setup": 256547000,
+              "certificate": 96000,
+              "fallback": 894000,
+              "execution": 298000,
+              "requests": 128,
+              "total": 257835000
+            },
+            {
+              "setup": 256547000,
+              "certificate": 188000,
+              "fallback": 1729000,
+              "execution": 628000,
+              "requests": 256,
+              "total": 259092000
+            },
+            {
+              "setup": 256547000,
+              "certificate": 471000,
+              "fallback": 4329000,
+              "execution": 1386000,
+              "requests": 512,
+              "total": 262733000
+            }
+          ],
+          [
+            {
+              "setup": 263038000,
+              "certificate": 8000,
+              "fallback": 68000,
+              "execution": 17000,
+              "requests": 4,
+              "total": 263131000
+            },
+            {
+              "setup": 263038000,
+              "certificate": 30000,
+              "fallback": 172000,
+              "execution": 74000,
+              "requests": 12,
+              "total": 263314000
+            },
+            {
+              "setup": 263038000,
+              "certificate": 46000,
+              "fallback": 281000,
+              "execution": 130000,
+              "requests": 32,
+              "total": 263495000
+            },
+            {
+              "setup": 263038000,
+              "certificate": 73000,
+              "fallback": 534000,
+              "execution": 203000,
+              "requests": 64,
+              "total": 263848000
+            },
+            {
+              "setup": 263038000,
+              "certificate": 127000,
+              "fallback": 1022000,
+              "execution": 337000,
+              "requests": 128,
+              "total": 264524000
+            },
+            {
+              "setup": 263038000,
+              "certificate": 211000,
+              "fallback": 1852000,
+              "execution": 618000,
+              "requests": 256,
+              "total": 265719000
+            },
+            {
+              "setup": 263038000,
+              "certificate": 406000,
+              "fallback": 3675000,
+              "execution": 1148000,
+              "requests": 512,
+              "total": 268267000
+            }
+          ],
+          [
+            {
+              "setup": 270749000,
+              "certificate": 8000,
+              "fallback": 52000,
+              "execution": 16000,
+              "requests": 4,
+              "total": 270825000
+            },
+            {
+              "setup": 270749000,
+              "certificate": 17000,
+              "fallback": 83000,
+              "execution": 41000,
+              "requests": 12,
+              "total": 270890000
+            },
+            {
+              "setup": 270749000,
+              "certificate": 49000,
+              "fallback": 187000,
+              "execution": 118000,
+              "requests": 32,
+              "total": 271103000
+            },
+            {
+              "setup": 270749000,
+              "certificate": 103000,
+              "fallback": 671000,
+              "execution": 291000,
+              "requests": 64,
+              "total": 271814000
+            },
+            {
+              "setup": 270749000,
+              "certificate": 282000,
+              "fallback": 2189000,
+              "execution": 748000,
+              "requests": 128,
+              "total": 273968000
+            },
+            {
+              "setup": 270749000,
+              "certificate": 404000,
+              "fallback": 3247000,
+              "execution": 1142000,
+              "requests": 256,
+              "total": 275542000
+            },
+            {
+              "setup": 270749000,
+              "certificate": 611000,
+              "fallback": 5152000,
+              "execution": 1717000,
+              "requests": 512,
+              "total": 278229000
+            }
+          ],
+          [
+            {
+              "setup": 266212000,
+              "certificate": 6000,
+              "fallback": 46000,
+              "execution": 12000,
+              "requests": 4,
+              "total": 266276000
+            },
+            {
+              "setup": 266212000,
+              "certificate": 12000,
+              "fallback": 78000,
+              "execution": 38000,
+              "requests": 12,
+              "total": 266340000
+            },
+            {
+              "setup": 266212000,
+              "certificate": 35000,
+              "fallback": 194000,
+              "execution": 122000,
+              "requests": 32,
+              "total": 266563000
+            },
+            {
+              "setup": 266212000,
+              "certificate": 57000,
+              "fallback": 430000,
+              "execution": 194000,
+              "requests": 64,
+              "total": 266893000
+            },
+            {
+              "setup": 266212000,
+              "certificate": 116000,
+              "fallback": 920000,
+              "execution": 326000,
+              "requests": 128,
+              "total": 267574000
+            },
+            {
+              "setup": 266212000,
+              "certificate": 203000,
+              "fallback": 1776000,
+              "execution": 635000,
+              "requests": 256,
+              "total": 268826000
+            },
+            {
+              "setup": 266212000,
+              "certificate": 412000,
+              "fallback": 3883000,
+              "execution": 1296000,
+              "requests": 512,
+              "total": 271803000
+            }
+          ],
+          [
+            {
+              "setup": 300131000,
+              "certificate": 8000,
+              "fallback": 52000,
+              "execution": 16000,
+              "requests": 4,
+              "total": 300207000
+            },
+            {
+              "setup": 300131000,
+              "certificate": 15000,
+              "fallback": 89000,
+              "execution": 49000,
+              "requests": 12,
+              "total": 300284000
+            },
+            {
+              "setup": 300131000,
+              "certificate": 33000,
+              "fallback": 224000,
+              "execution": 117000,
+              "requests": 32,
+              "total": 300505000
+            },
+            {
+              "setup": 300131000,
+              "certificate": 60000,
+              "fallback": 511000,
+              "execution": 209000,
+              "requests": 64,
+              "total": 300911000
+            },
+            {
+              "setup": 300131000,
+              "certificate": 123000,
+              "fallback": 1095000,
+              "execution": 367000,
+              "requests": 128,
+              "total": 301716000
+            },
+            {
+              "setup": 300131000,
+              "certificate": 238000,
+              "fallback": 2038000,
+              "execution": 704000,
+              "requests": 256,
+              "total": 303111000
+            },
+            {
+              "setup": 300131000,
+              "certificate": 485000,
+              "fallback": 4126000,
+              "execution": 1325000,
+              "requests": 512,
+              "total": 306067000
+            }
+          ]
+        ],
+        "direct-sparse": [
+          [
+            {
+              "setup": 2280000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 3981000,
+              "requests": 4,
+              "total": 6261000
+            },
+            {
+              "setup": 2280000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 13071000,
+              "requests": 12,
+              "total": 15351000
+            },
+            {
+              "setup": 2280000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 34392000,
+              "requests": 32,
+              "total": 36672000
+            },
+            {
+              "setup": 2280000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 66257000,
+              "requests": 64,
+              "total": 68537000
+            },
+            {
+              "setup": 2280000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 131171000,
+              "requests": 128,
+              "total": 133451000
+            },
+            {
+              "setup": 2280000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 256217000,
+              "requests": 256,
+              "total": 258497000
+            },
+            {
+              "setup": 2280000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 508129000,
+              "requests": 512,
+              "total": 510409000
+            }
+          ],
+          [
+            {
+              "setup": 3818000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 5127000,
+              "requests": 4,
+              "total": 8945000
+            },
+            {
+              "setup": 3818000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 13737000,
+              "requests": 12,
+              "total": 17555000
+            },
+            {
+              "setup": 3818000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 38784000,
+              "requests": 32,
+              "total": 42602000
+            },
+            {
+              "setup": 3818000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 78171000,
+              "requests": 64,
+              "total": 81989000
+            },
+            {
+              "setup": 3818000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 155543000,
+              "requests": 128,
+              "total": 159361000
+            },
+            {
+              "setup": 3818000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 304933000,
+              "requests": 256,
+              "total": 308751000
+            },
+            {
+              "setup": 3818000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 604190000,
+              "requests": 512,
+              "total": 608008000
+            }
+          ],
+          [
+            {
+              "setup": 2362000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 4422000,
+              "requests": 4,
+              "total": 6784000
+            },
+            {
+              "setup": 2362000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 14128000,
+              "requests": 12,
+              "total": 16490000
+            },
+            {
+              "setup": 2362000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 35307000,
+              "requests": 32,
+              "total": 37669000
+            },
+            {
+              "setup": 2362000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 71061000,
+              "requests": 64,
+              "total": 73423000
+            },
+            {
+              "setup": 2362000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 140325000,
+              "requests": 128,
+              "total": 142687000
+            },
+            {
+              "setup": 2362000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 282775000,
+              "requests": 256,
+              "total": 285137000
+            },
+            {
+              "setup": 2362000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 593953000,
+              "requests": 512,
+              "total": 596315000
+            }
+          ],
+          [
+            {
+              "setup": 2623000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 4547000,
+              "requests": 4,
+              "total": 7170000
+            },
+            {
+              "setup": 2623000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 15313000,
+              "requests": 12,
+              "total": 17936000
+            },
+            {
+              "setup": 2623000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 40551000,
+              "requests": 32,
+              "total": 43174000
+            },
+            {
+              "setup": 2623000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 84892000,
+              "requests": 64,
+              "total": 87515000
+            },
+            {
+              "setup": 2623000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 167836000,
+              "requests": 128,
+              "total": 170459000
+            },
+            {
+              "setup": 2623000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 329344000,
+              "requests": 256,
+              "total": 331967000
+            },
+            {
+              "setup": 2623000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 644561000,
+              "requests": 512,
+              "total": 647184000
+            }
+          ],
+          [
+            {
+              "setup": 3074000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 4901000,
+              "requests": 4,
+              "total": 7975000
+            },
+            {
+              "setup": 3074000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 16199000,
+              "requests": 12,
+              "total": 19273000
+            },
+            {
+              "setup": 3074000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 43552000,
+              "requests": 32,
+              "total": 46626000
+            },
+            {
+              "setup": 3074000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 84881000,
+              "requests": 64,
+              "total": 87955000
+            },
+            {
+              "setup": 3074000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 173721000,
+              "requests": 128,
+              "total": 176795000
+            },
+            {
+              "setup": 3074000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 342362000,
+              "requests": 256,
+              "total": 345436000
+            },
+            {
+              "setup": 3074000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 705617000,
+              "requests": 512,
+              "total": 708691000
+            }
+          ],
+          [
+            {
+              "setup": 3851000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 4600000,
+              "requests": 4,
+              "total": 8451000
+            },
+            {
+              "setup": 3851000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 15464000,
+              "requests": 12,
+              "total": 19315000
+            },
+            {
+              "setup": 3851000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 39130000,
+              "requests": 32,
+              "total": 42981000
+            },
+            {
+              "setup": 3851000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 75140000,
+              "requests": 64,
+              "total": 78991000
+            },
+            {
+              "setup": 3851000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 149641000,
+              "requests": 128,
+              "total": 153492000
+            },
+            {
+              "setup": 3851000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 298751000,
+              "requests": 256,
+              "total": 302602000
+            },
+            {
+              "setup": 3851000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 680864000,
+              "requests": 512,
+              "total": 684715000
+            }
+          ],
+          [
+            {
+              "setup": 3144000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 4642000,
+              "requests": 4,
+              "total": 7786000
+            },
+            {
+              "setup": 3144000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 14513000,
+              "requests": 12,
+              "total": 17657000
+            },
+            {
+              "setup": 3144000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 39231000,
+              "requests": 32,
+              "total": 42375000
+            },
+            {
+              "setup": 3144000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 80375000,
+              "requests": 64,
+              "total": 83519000
+            },
+            {
+              "setup": 3144000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 162923000,
+              "requests": 128,
+              "total": 166067000
+            },
+            {
+              "setup": 3144000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 325839000,
+              "requests": 256,
+              "total": 328983000
+            },
+            {
+              "setup": 3144000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 647923000,
+              "requests": 512,
+              "total": 651067000
+            }
+          ]
+        ],
+        "direct-modal": [
+          [
+            {
+              "setup": 221712000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 96000,
+              "requests": 4,
+              "total": 221808000
+            },
+            {
+              "setup": 221712000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 198000,
+              "requests": 12,
+              "total": 221910000
+            },
+            {
+              "setup": 221712000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 435000,
+              "requests": 32,
+              "total": 222147000
+            },
+            {
+              "setup": 221712000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 832000,
+              "requests": 64,
+              "total": 222544000
+            },
+            {
+              "setup": 221712000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 1588000,
+              "requests": 128,
+              "total": 223300000
+            },
+            {
+              "setup": 221712000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 3125000,
+              "requests": 256,
+              "total": 224837000
+            },
+            {
+              "setup": 221712000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 6434000,
+              "requests": 512,
+              "total": 228146000
+            }
+          ],
+          [
+            {
+              "setup": 221793000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 82000,
+              "requests": 4,
+              "total": 221875000
+            },
+            {
+              "setup": 221793000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 202000,
+              "requests": 12,
+              "total": 221995000
+            },
+            {
+              "setup": 221793000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 471000,
+              "requests": 32,
+              "total": 222264000
+            },
+            {
+              "setup": 221793000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 890000,
+              "requests": 64,
+              "total": 222683000
+            },
+            {
+              "setup": 221793000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 1727000,
+              "requests": 128,
+              "total": 223520000
+            },
+            {
+              "setup": 221793000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 3265000,
+              "requests": 256,
+              "total": 225058000
+            },
+            {
+              "setup": 221793000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 6266000,
+              "requests": 512,
+              "total": 228059000
+            }
+          ],
+          [
+            {
+              "setup": 256567000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 273000,
+              "requests": 4,
+              "total": 256840000
+            },
+            {
+              "setup": 256567000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 545000,
+              "requests": 12,
+              "total": 257112000
+            },
+            {
+              "setup": 256567000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 1114000,
+              "requests": 32,
+              "total": 257681000
+            },
+            {
+              "setup": 256567000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 1603000,
+              "requests": 64,
+              "total": 258170000
+            },
+            {
+              "setup": 256567000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 2587000,
+              "requests": 128,
+              "total": 259154000
+            },
+            {
+              "setup": 256567000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 4487000,
+              "requests": 256,
+              "total": 261054000
+            },
+            {
+              "setup": 256567000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 8084000,
+              "requests": 512,
+              "total": 264651000
+            }
+          ],
+          [
+            {
+              "setup": 250255000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 94000,
+              "requests": 4,
+              "total": 250349000
+            },
+            {
+              "setup": 250255000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 210000,
+              "requests": 12,
+              "total": 250465000
+            },
+            {
+              "setup": 250255000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 524000,
+              "requests": 32,
+              "total": 250779000
+            },
+            {
+              "setup": 250255000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 1006000,
+              "requests": 64,
+              "total": 251261000
+            },
+            {
+              "setup": 250255000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 1942000,
+              "requests": 128,
+              "total": 252197000
+            },
+            {
+              "setup": 250255000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 3780000,
+              "requests": 256,
+              "total": 254035000
+            },
+            {
+              "setup": 250255000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 8412000,
+              "requests": 512,
+              "total": 258667000
+            }
+          ],
+          [
+            {
+              "setup": 248958000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 215000,
+              "requests": 4,
+              "total": 249173000
+            },
+            {
+              "setup": 248958000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 336000,
+              "requests": 12,
+              "total": 249294000
+            },
+            {
+              "setup": 248958000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 701000,
+              "requests": 32,
+              "total": 249659000
+            },
+            {
+              "setup": 248958000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 1161000,
+              "requests": 64,
+              "total": 250119000
+            },
+            {
+              "setup": 248958000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 2068000,
+              "requests": 128,
+              "total": 251026000
+            },
+            {
+              "setup": 248958000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 3857000,
+              "requests": 256,
+              "total": 252815000
+            },
+            {
+              "setup": 248958000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 7523000,
+              "requests": 512,
+              "total": 256481000
+            }
+          ],
+          [
+            {
+              "setup": 297879000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 145000,
+              "requests": 4,
+              "total": 298024000
+            },
+            {
+              "setup": 297879000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 282000,
+              "requests": 12,
+              "total": 298161000
+            },
+            {
+              "setup": 297879000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 614000,
+              "requests": 32,
+              "total": 298493000
+            },
+            {
+              "setup": 297879000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 1204000,
+              "requests": 64,
+              "total": 299083000
+            },
+            {
+              "setup": 297879000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 2317000,
+              "requests": 128,
+              "total": 300196000
+            },
+            {
+              "setup": 297879000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 4715000,
+              "requests": 256,
+              "total": 302594000
+            },
+            {
+              "setup": 297879000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 9682000,
+              "requests": 512,
+              "total": 307561000
+            }
+          ],
+          [
+            {
+              "setup": 323804000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 134000,
+              "requests": 4,
+              "total": 323938000
+            },
+            {
+              "setup": 323804000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 273000,
+              "requests": 12,
+              "total": 324077000
+            },
+            {
+              "setup": 323804000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 603000,
+              "requests": 32,
+              "total": 324407000
+            },
+            {
+              "setup": 323804000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 1135000,
+              "requests": 64,
+              "total": 324939000
+            },
+            {
+              "setup": 323804000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 2206000,
+              "requests": 128,
+              "total": 326010000
+            },
+            {
+              "setup": 323804000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 4454000,
+              "requests": 256,
+              "total": 328258000
+            },
+            {
+              "setup": 323804000,
+              "certificate": 0,
+              "fallback": 0,
+              "execution": 9057000,
+              "requests": 512,
+              "total": 332861000
+            }
+          ]
+        ]
+      },
+      "proof": {
+        "staged": {
+          "released": 257,
+          "max_error": 0.0073318706335419115,
+          "violations": 0
+        },
+        "spectral": {
+          "released": 262,
+          "max_error": 0.009861649348642476,
+          "violations": 0
+        },
+        "direct-sparse": {
+          "released": 0,
+          "max_error": 1.3514360474651086e-14,
+          "violations": 0
+        },
+        "direct-modal": {
+          "released": 0,
+          "max_error": 2.5280127167889325e-14,
+          "violations": 0
+        }
+      },
+      "shared_independent_audit_cpu_ns": 6585656000,
+      "independent_comparison_cpu_ns_by_arm": {
+        "staged": 43790000,
+        "spectral": 11403000,
+        "direct-sparse": 8975000,
+        "direct-modal": 8198000
+      },
+      "prefix_comparison": [
+        {
+          "requests": 4,
+          "fastest_alternative": "direct-sparse",
+          "staged_vs_fastest_ns": 5678000
+        },
+        {
+          "requests": 12,
+          "fastest_alternative": "direct-sparse",
+          "staged_vs_fastest_ns": -1992000
+        },
+        {
+          "requests": 32,
+          "fastest_alternative": "direct-sparse",
+          "staged_vs_fastest_ns": -18518000
+        },
+        {
+          "requests": 64,
+          "fastest_alternative": "direct-sparse",
+          "staged_vs_fastest_ns": -39717000
+        },
+        {
+          "requests": 128,
+          "fastest_alternative": "direct-sparse",
+          "staged_vs_fastest_ns": -76282000
+        },
+        {
+          "requests": 256,
+          "fastest_alternative": "direct-modal",
+          "staged_vs_fastest_ns": -98070000
+        },
+        {
+          "requests": 512,
+          "fastest_alternative": "direct-modal",
+          "staged_vs_fastest_ns": 59081000
+        }
+      ],
+      "sustained_break_even_requests": null,
+      "example": {
+        "request": 7,
+        "scope": [
+          7,
+          17,
+          72,
+          336,
+          479
+        ],
+        "discount": 0.9999804256605233,
+        "tolerance": 0.001,
+        "error": 1.6600663263272874e-07
+      }
+    }
+  },
+  "wall_ns": 25908255417,
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "versions": {
+    "numpy": "1.26.4",
+    "scipy": "1.11.3",
+    "networkx": "3.1"
+  }
+}
